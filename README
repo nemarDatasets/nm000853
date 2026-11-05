@@ -69,3 +69,10 @@ Acquisition facts that the recording files do not state, with where each value c
 - session labels A, C and M are the condition letters of the source file names; the files do not define them (see the Stage 1 manuscript, Manuscript v2.pdf, in the source release).
 - the participant of the 2021 file raw_fNIRS_pilot_data is not stated, so it has its own subject label.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/zenodo_8108750/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check FLAG (hbo: declared unit implies median SD 386 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 357 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); hbr: declared unit implies median SD 216 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout VARIES, 0 outlier recordings.
+- Paper (not included as PDF: licence/availability): https://doi.org/10.24072/pci.rr.101114

@@ -1,0 +1,123 @@
+{
+ "id": "zenodo_8108750",
+ "qc_version": "qc-1",
+ "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/zenodo_8108750/bids",
+ "n_recordings": 7,
+ "n_read": 7,
+ "read_errors": [],
+ "by_type": {
+  "hbo": {
+   "recordings": 7,
+   "verdict": "FLAG",
+   "verdict_counts": {
+    "FLAG": 7
+   },
+   "reasons": {
+    "declared unit implies median SD 386 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4)": 1,
+    "declared unit implies median SD 357 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4)": 1,
+    "declared unit implies median SD 430 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4)": 1,
+    "declared unit implies median SD 445 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4)": 1,
+    "declared unit implies median SD 451 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4)": 1,
+    "declared unit implies median SD 500 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4)": 1,
+    "declared unit implies median SD 1.47e+03 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4)": 1
+   },
+   "units_channels_tsv": {
+    "mM.cm": 192
+   },
+   "units_snirf": {
+    "none": 192
+   },
+   "median_channel_sd_p50": 0.0444545,
+   "median_channel_sd_range": [
+    0.0356515,
+    0.147252
+   ],
+   "median_level_p50": -0.001097,
+   "magnitude_suggests": {
+    "uM": 7
+   },
+   "flag_examples": [
+    "sub-S01/ses-A/nirs/sub-S01_ses-A_task-unknown_nirs.snirf",
+    "sub-S01/ses-C/nirs/sub-S01_ses-C_task-unknown_nirs.snirf",
+    "sub-S01/ses-M/nirs/sub-S01_ses-M_task-unknown_nirs.snirf",
+    "sub-S02/ses-A/nirs/sub-S02_ses-A_task-unknown_nirs.snirf",
+    "sub-S02/ses-C/nirs/sub-S02_ses-C_task-unknown_nirs.snirf",
+    "sub-S02/ses-M/nirs/sub-S02_ses-M_task-unknown_nirs.snirf",
+    "sub-p001/nirs/sub-p001_task-unknown_nirs.snirf"
+   ]
+  },
+  "hbr": {
+   "recordings": 7,
+   "verdict": "FLAG",
+   "verdict_counts": {
+    "FLAG": 7
+   },
+   "reasons": {
+    "declared unit implies median SD 216 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4)": 1,
+    "declared unit implies median SD 143 uM (outside 0.005-50.0 uM); magnitudes fit mM (scaling factor ~1e+1)": 1,
+    "declared unit implies median SD 192 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4)": 1,
+    "declared unit implies median SD 352 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4)": 1,
+    "declared unit implies median SD 332 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4)": 1,
+    "declared unit implies median SD 382 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4)": 1,
+    "declared unit implies median SD 1.13e+03 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4)": 1
+   },
+   "units_channels_tsv": {
+    "mM.cm": 192
+   },
+   "units_snirf": {
+    "none": 192
+   },
+   "median_channel_sd_p50": 0.0332119,
+   "median_channel_sd_range": [
+    0.0143492,
+    0.113262
+   ],
+   "median_level_p50": 0.00923,
+   "magnitude_suggests": {
+    "uM": 6,
+    "mM": 1
+   },
+   "flag_examples": [
+    "sub-S01/ses-A/nirs/sub-S01_ses-A_task-unknown_nirs.snirf",
+    "sub-S01/ses-C/nirs/sub-S01_ses-C_task-unknown_nirs.snirf",
+    "sub-S01/ses-M/nirs/sub-S01_ses-M_task-unknown_nirs.snirf",
+    "sub-S02/ses-A/nirs/sub-S02_ses-A_task-unknown_nirs.snirf",
+    "sub-S02/ses-C/nirs/sub-S02_ses-C_task-unknown_nirs.snirf",
+    "sub-S02/ses-M/nirs/sub-S02_ses-M_task-unknown_nirs.snirf",
+    "sub-p001/nirs/sub-p001_task-unknown_nirs.snirf"
+   ]
+  }
+ },
+ "sampling": {
+  "sfreq_sidecar": {
+   "10.0": 5,
+   "5.26316": 1,
+   "7.69231": 1
+  },
+  "n_mismatch_gt1pct": 0,
+  "max_rel_err": 0.0,
+  "time_unit": {
+   "s": 7
+  },
+  "n_time_not_increasing": 0,
+  "n_time_gaps": 0,
+  "n_duration_mismatch": 0,
+  "examples": []
+ },
+ "events": {
+  "recordings_with_events_tsv": 7,
+  "events_total": 41,
+  "n_nonnumeric_onset": 0,
+  "n_before_start": 0,
+  "n_after_end": 0,
+  "n_end_after_recording": 0,
+  "recordings_units_suspect": {},
+  "examples_outside": []
+ },
+ "problems": [
+  "hbo: declared unit implies median SD 386 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 357 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4)",
+  "hbr: declared unit implies median SD 216 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 143 uM (outside 0.005-50.0 uM); magnitudes fit mM (scaling factor ~1e+1)"
+ ],
+ "verdict": "FLAG",
+ "seconds": 1.9
+}

@@ -1,0 +1,8 @@
+file	subject	n_channels	layout_sig	sci_median	cardiac_frac_median	pct_channels_flat_gt50	pct_channels_nan_gt50	pct_channels_saturated_gt5	log10_median_sd	z_sci_median	z_cardiac_frac_median	z_log10_median_sd
+sub-S01/ses-A/nirs/sub-S01_ses-A_task-unknown_nirs.snirf	S01	52	47374e4cd3c7	n/a	0.0888893	0.0	0.0	0.0	-1.54091	n/a	0.0	-0.67
+sub-S01/ses-C/nirs/sub-S01_ses-C_task-unknown_nirs.snirf	S01	52	47374e4cd3c7	n/a	0.104062	0.0	0.0	0.0	-1.64128	n/a	0.23	-1.22
+sub-S01/ses-M/nirs/sub-S01_ses-M_task-unknown_nirs.snirf	S01	70	6e4c06606d75	n/a	0.194699	8.57	0.0	8.57	-1.54391	n/a	1.59	-0.69
+sub-S02/ses-A/nirs/sub-S02_ses-A_task-unknown_nirs.snirf	S02	52	47374e4cd3c7	n/a	0.040506	0.0	0.0	0.0	-1.41703	n/a	-0.73	0.0
+sub-S02/ses-C/nirs/sub-S02_ses-C_task-unknown_nirs.snirf	S02	52	47374e4cd3c7	n/a	0.0439166	0.0	0.0	0.0	-1.41519	n/a	-0.67	0.01
+sub-S02/ses-M/nirs/sub-S02_ses-M_task-unknown_nirs.snirf	S02	52	47374e4cd3c7	n/a	0.0490215	0.0	0.0	0.0	-1.34716	n/a	-0.6	0.38
+sub-p001/nirs/sub-p001_task-unknown_nirs.snirf	p001	54	2d08e393469d	n/a	0.198206	0.0	0.0	0.0	-0.906463	n/a	1.64	2.78
