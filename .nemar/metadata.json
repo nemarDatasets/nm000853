@@ -1,9 +1,36 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS of cerebral responses to auditory stimuli during submaximal exercise (Chambers 2026)",
+  "description": "Pilot functional near-infrared spectroscopy (fNIRS) recordings of cerebral oxygenation responses to auditory stimuli during submaximal exercise, collected for a registered report. The release contains 7 Shimadzu FOIRE/LABNIRS recordings from 3 subjects (about 3.1 hours in total). The recordings are converted to BIDS-NIRS (SNIRF) with hemoglobin (HbO, HbR, HbT) channels and event markers.",
+  "methods_description": "Continuous-wave fNIRS recorded with a Shimadzu FOIRE-3000/16 system (lasers at 780, 805 and 830 nm per the study protocol). Hemoglobin values are exported as concentration change multiplied by optical path length (mM·cm). Event markers were converted to stimulus events. No filtering or resampling was applied during BIDS conversion.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Blinded For Peer Review.": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "Exercise",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
+    },
+    {
+      "term": "auditory stimulation"
+    },
+    {
+      "term": "cerebral oxygenation"
+    },
+    {
+      "term": "hemoglobin"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.8108750",
@@ -19,47 +46,33 @@
       "identifier": "https://nemar.org/dataset/nm000853",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.24072/pci.rr.101114",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
-  "title": "fNIRS of cerebral responses to auditory stimuli during submaximal exercise (Chambers 2026)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "63.48 MB (8 files)"
+    "485 MB (28 files)"
   ],
   "formats": [
+    ".Rmd",
+    ".TXT",
+    ".docx",
     ".json",
+    ".pdf",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt"
   ],
-  "description": "Pilot functional near-infrared spectroscopy (fNIRS) recordings acquired to examine cerebral responses to auditory stimuli during submaximal exercise, associated with a registered report. The BIDS-NIRS (SNIRF) conversion contains seven recordings from three subjects (about 3.1 hours) with hemoglobin concentration signals (HbO, HbR, HbT) and stimulus events. It is a converted copy of a public Zenodo release.",
-  "methods_description": "Recordings were made with a continuous-wave Shimadzu FOIRE-3000/16 fNIRS system, with protocol wavelengths of 780, 805 and 830 nm. Hemoglobin values are exported in mM·cm. The Shimadzu text exports were converted to SNIRF 1.1 without filtering or resampling, and event codes from the marker column became stimulus events.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Near-infrared spectroscopy"
-    },
-    {
-      "term": "Exercise",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
-    },
-    {
-      "term": "auditory stimuli"
-    },
-    {
-      "term": "hemoglobin"
-    },
-    {
-      "term": "submaximal exercise"
-    }
-  ],
-  "source_hash": "9cd5d9e827fae0c3a30cdc35fdb88ba8942936cac4ffc94a816325361ec4bca3"
+  "source_hash": "7cf7e5e0ae3be5a741ecd570d4a1f208dbad892a1e3e7d5207a0399dfc2fd982"
 }
