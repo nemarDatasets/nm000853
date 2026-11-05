@@ -1,0 +1,28 @@
+{
+  "Name": "fNIRS of cerebral responses to auditory stimuli during submaximal exercise (Chambers 2026)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Blinded For Peer Review."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.8108750",
+    "https://zenodo.org/record/8108750"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "db69ab7eac",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5281/zenodo.8108750",
+      "URL": "https://zenodo.org/record/8108750"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+}

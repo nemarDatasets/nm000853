@@ -1,0 +1,12 @@
+{
+  "id": "zenodo_8108750",
+  "cid": "zenodo:8108750",
+  "format": "table",
+  "n_selected": 7,
+  "n_ok": 7,
+  "n_fail": 0,
+  "subjects": 3,
+  "hours": 3.086,
+  "rt_all": true,
+  "converter_commit": "db69ab7eac"
+}
