@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of cerebral responses to auditory stimuli during submaximal exercise (Chambers 2026)",
-  "description": "Pilot functional near-infrared spectroscopy (fNIRS) recordings of cerebral oxygenation responses to auditory stimuli during submaximal exercise, collected for a registered report. The release contains 7 Shimadzu FOIRE/LABNIRS recordings from 3 subjects (about 3.1 hours in total). The recordings are converted to BIDS-NIRS (SNIRF) with hemoglobin (HbO, HbR, HbT) channels and event markers.",
-  "methods_description": "Continuous-wave fNIRS recorded with a Shimadzu FOIRE-3000/16 system (lasers at 780, 805 and 830 nm per the study protocol). Hemoglobin values are exported as concentration change multiplied by optical path length (mM·cm). Event markers were converted to stimulus events. No filtering or resampling was applied during BIDS conversion.",
+  "description": "Pilot functional near-infrared spectroscopy (fNIRS) recordings investigating cerebral oxygenation responses to auditory stimuli during submaximal exercise, accompanying a registered report. The BIDS-NIRS copy contains 7 recordings from 3 subjects (about 3.1 hours) with oxy-, deoxy- and total hemoglobin signals in SNIRF format, plus stimulus event markers.",
+  "methods_description": "Continuous-wave fNIRS recorded with a Shimadzu FOIRE-3000/16 system (lasers at 780, 805 and 830 nm). Shimadzu text exports of hemoglobin changes (mM·cm) were converted to SNIRF 1.1 and BIDS-NIRS without filtering or resampling; event markers became events.tsv files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,7 +14,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Near-infrared spectroscopy"
     },
     {
       "term": "Exercise",
@@ -28,7 +28,7 @@
       "term": "cerebral oxygenation"
     },
     {
-      "term": "hemoglobin"
+      "term": "registered report"
     }
   ],
   "related_identifiers": [
@@ -66,6 +66,7 @@
     ".TXT",
     ".docx",
     ".json",
+    ".md",
     ".pdf",
     ".png",
     ".py",
@@ -74,5 +75,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "7cf7e5e0ae3be5a741ecd570d4a1f208dbad892a1e3e7d5207a0399dfc2fd982"
+  "source_hash": "abc68eb9d92505b7bcabb335830803b39b1d1c920425dee952441de586ad83e0"
 }
