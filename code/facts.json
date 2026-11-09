@@ -6,6 +6,92 @@
       "source": "Shimadzu brochure C297-E089C, Near-Infrared Optical Brain-Function Imaging Systems (2023), p.4 and p.13: https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/brochures/22410/c297-e089.pdf",
       "quote": "\"Since the exact path traversed by the light through the body (optical path length) cannot be determined, it is not possible to calculate the Hb concentration as an absolute value. Therefore, the change in Hb (change in Hb concentration multiplied by the path length) is determined instead.\" Fig. axis: \"Hb concentration fluctuations (mM cm)\"",
       "note": "Shimadzu LABNIRS/FOIRE/LIGHTNIRS Hb output = concentration change x optical path length in mM*cm (manufacturer documentation); divide by the path length (source-detector distance, 3 cm for the standard adult probe per the same brochure, x DPF) to get mM. Magnitude check: released values are ~0.01-0.02, inside the brochure example range of +-0.06 mM cm."
+    },
+    "device.make": {
+      "value": "Shimadzu",
+      "confidence": "stated",
+      "source": "repository record doi:10.5281/zenodo.8108750, attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 (paper/report match 2026-11-08)",
+      "quote": "(FOIRE-3000/16; Shimadzu, Kyoto)",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "device.model": {
+      "value": "FOIRE-3000/16",
+      "confidence": "stated",
+      "source": "repository record doi:10.5281/zenodo.8108750, attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 (paper/report match 2026-11-08)",
+      "quote": "(FOIRE-3000/16; Shimadzu, Kyoto)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "device.wavelengths_nm": {
+      "value": [
+        780,
+        805,
+        830
+      ],
+      "confidence": "stated",
+      "source": "repository record doi:10.5281/zenodo.8108750, attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 (paper/report match 2026-11-08)",
+      "quote": "from three lasers (class 1M) at three wavelengths of 780, 805 and 830 nm",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "device.sampling_rate_hz": {
+      "value": 10,
+      "confidence": "stated",
+      "source": "repository record doi:10.5281/zenodo.8108750, attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 (paper/report match 2026-11-08)",
+      "quote": "The sampling frequency will be set at 10 Hz",
+      "note": "paper/report match verdict agree: the deposited data agree (planned setting)"
+    },
+    "placement.n_sources": {
+      "value": 11,
+      "confidence": "stated",
+      "source": "repository record doi:10.5281/zenodo.8108750, attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 (paper/report match 2026-11-08)",
+      "quote": "Thus, a 26-channel model (11 sources and 15 detectors) will be designed",
+      "note": "paper/report match verdict agree: the deposited data agree (montage; the device has 16 sources and 16 detectors)"
+    },
+    "placement.n_detectors": {
+      "value": 15,
+      "confidence": "stated",
+      "source": "repository record doi:10.5281/zenodo.8108750, attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 (paper/report match 2026-11-08)",
+      "quote": "Thus, a 26-channel model (11 sources and 15 detectors) will be designed",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.n_channels": {
+      "value": 26,
+      "confidence": "stated",
+      "source": "repository record doi:10.5281/zenodo.8108750, attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 (paper/report match 2026-11-08)",
+      "quote": "Thus, a 26-channel model (11 sources and 15 detectors) will be designed",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.sd_distance_mm": {
+      "value": 30,
+      "confidence": "stated",
+      "source": "repository record doi:10.5281/zenodo.8108750, attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 (paper/report match 2026-11-08)",
+      "quote": "Adjacent sources and detectors of infrared light are ~3 cm apart.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (~3 cm)"
+    },
+    "placement.system": {
+      "value": "10-20",
+      "confidence": "stated",
+      "source": "repository record doi:10.5281/zenodo.8108750, attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 (paper/report match 2026-11-08)",
+      "quote": "in accord with the International 10–20 system guidelines for standard electrode293 positions (Jasper, 1958)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.holder": {
+      "value": "rigid fNIRS headset",
+      "confidence": "stated",
+      "source": "repository record doi:10.5281/zenodo.8108750, attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 (paper/report match 2026-11-08)",
+      "quote": "headset is rigid and does not facilitate customisation of optode positioning",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.regions": {
+      "value": [
+        "bilateral dorsolateral prefrontal cortex",
+        "medial prefrontal cortex",
+        "lateral parietal cortex",
+        "primary visual cortex (negative control)"
+      ],
+      "confidence": "stated",
+      "source": "repository record doi:10.5281/zenodo.8108750, attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 (paper/report match 2026-11-08)",
+      "quote": "bilateral dlPFC (Brodmann areas [BAs] 9 and 46), medial prefrontal cortex (BAs 10295 and 11), lateral parietal cortex (BA 39 and 40) and primary visual cortex (BA 17)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
     }
   },
   "confidence_classes": {

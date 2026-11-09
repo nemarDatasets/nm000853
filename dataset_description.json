@@ -25,5 +25,8 @@
       "URL": "https://zenodo.org/record/8108750"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
+  "EthicsApprovals": [
+    "committee of the University of _____ (ref. D2021-001)"
+  ]
 }

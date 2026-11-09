@@ -1,0 +1,6 @@
+Repository record: Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise
+DOI: https://doi.org/10.5281/zenodo.8108750
+Journal / year: n/a 2023
+File: 10.5281_zenodo.8108750.txt: plain text of the copy at https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 (n/a); spans flagged by the privacy screen replaced by "[screened]".
+Text licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: text/nm000853.meta.json (other_documents entry k=9, licence_of_this_copy); text record text/nm000853__9.txt; retrieved n/a.
+Please cite the repository record; the licence terms above apply to these files.
