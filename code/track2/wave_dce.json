@@ -1,0 +1,49 @@
+{
+ "base": "cac5bb3af1399c25df386ced514ce253b031877f",
+ "code_version": "a17591289f1dda71b4838fa56f2f093f1352b59f manifest_sha256=ca481ff5ff41d5d956df9545dfc9539f90f2e34dd72dd1d8e2d4577ffb4e4984",
+ "inputs": {
+  "C": {
+   "base": "cac5bb3af1399c25df386ced514ce253b031877f",
+   "json_sha256": "102690a9e9cc39de7ef0a002d27c4b71935295f24638481555f47cea9787a3f1",
+   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000853.json",
+   "ready_sha256": "17cf7781f1fb7562751fc11e3092189232d77ce75383638ab64dc2a42c88befe"
+  }
+ },
+ "payloads_added": [
+  "C"
+ ],
+ "payloads_skipped": {},
+ "results": {
+  "C": {
+   "codes_added": 1,
+   "column": "trial_type",
+   "evidence": [
+    {
+     "code": "*",
+     "finding": "event_codes status not_stated; mapped 0; papers: 10.5281/zenodo.8108750 (oa_pdf); 10.5281/zenodo.8108750 (deposit_txt); 10.1162/imag.a.1166 (oa_html)",
+     "quote": "",
+     "source": "audit317/paper_montage_1111/evidence/nm000853.json (paper round, miner E)"
+    }
+   ],
+   "existing_differs": 0,
+   "files_changed": [
+    "task-unknown_events.json"
+   ],
+   "n_levels": 1,
+   "payload_base": "cac5bb3af1399c25df386ced514ce253b031877f",
+   "per_file": [
+    {
+     "codes_added": 1,
+     "file": "task-unknown_events.json",
+     "how": "Levels added"
+    }
+   ],
+   "status": "added",
+   "unmapped": [
+    "1"
+   ]
+  }
+ },
+ "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
+ "written_by": "fnirs_bids.track2_dce build-dce (private NEMAR enrichment, Track 2 wave DCE)"
+}
