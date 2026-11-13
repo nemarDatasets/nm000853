@@ -2,7 +2,7 @@
 
 - Repository record: Blinded For Peer Review. (first author) (2023). Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise. https://doi.org/10.5281/zenodo.8108750
 - Association: no-paper (data statement: Zenodo record with the Stage 1 manuscript and pilot data / deposit ReferencesAndLinks doi:10.5281/zenodo.8108750 and doi:10.24072/pci.rr.101114; [...]; N: planned N = 36 (pilot participants not counted) / deposit 3 sub-* folders, 7 recordings; task: cycle-ergometry at 5% above VT1 with music / audiobook / control / deposit TaskName unknown; device: Shimadzu FOIRE-3000/16, 780/805/830 nm, 10 Hz, 26-channel model (11 sources, 15 detectors) / deposit Shimadzu; 10 Hz (5 files), 11 src / 15 det / 26 pai [...]; authors: blinded for peer review (PCI RR recommendation by C. Chambers) / deposit Authors: Blinded For Peer Review.).
-- Match made by the facts lane against commit 6e3b33acb2767bed446f92e7fc9ca39c39a65bed; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 6e3b33acb276 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
