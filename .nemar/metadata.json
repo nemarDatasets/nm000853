@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS of cerebral responses to auditory stimuli during submaximal exercise (Chambers 2026)",
-  "description": "Pilot functional near-infrared spectroscopy (fNIRS) recordings investigating cerebral oxygenation responses to auditory stimuli during submaximal exercise, accompanying a registered report. The BIDS-NIRS copy contains 7 recordings from 3 subjects (about 3.1 hours) with oxy-, deoxy- and total hemoglobin signals in SNIRF format, plus stimulus event markers.",
-  "methods_description": "Continuous-wave fNIRS recorded with a Shimadzu FOIRE-3000/16 system (lasers at 780, 805 and 830 nm). Shimadzu text exports of hemoglobin changes (mM·cm) were converted to SNIRF 1.1 and BIDS-NIRS without filtering or resampling; event markers became events.tsv files.",
+  "title": "fNIRS cerebral oxygenation during submaximal cycling with music, an audiobook or no audio, pilot recordings (2023)",
+  "description": "Pilot functional near-infrared spectroscopy (fNIRS) recordings of cerebral oxygenation during submaximal cycling exercise under different auditory conditions (music, audiobook, or no audio). The data support a registered report on the cerebral mechanisms underlying the effects of auditory stimuli during exercise. This copy comprises 7 recordings from 3 subjects, converted to BIDS-NIRS (SNIRF) with hemoglobin concentration-change signals.",
+  "methods_description": "Data were recorded with a continuous-wave fNIRS system (Shimadzu FOIRE-3000/16) using three laser wavelengths (780, 805 and 830 nm) according to the study protocol. Shimadzu text exports with oxy-, deoxy- and total hemoglobin changes (mM·cm) were converted to SNIRF, with event markers becoming stimulus events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,7 +14,10 @@
       "term": "fNIRS"
     },
     {
-      "term": "Near-infrared spectroscopy"
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "cerebral oxygenation"
     },
     {
       "term": "Exercise",
@@ -22,13 +25,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
     },
     {
+      "term": "Music",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009146"
+    },
+    {
       "term": "auditory stimulation"
     },
     {
-      "term": "cerebral oxygenation"
-    },
-    {
-      "term": "registered report"
+      "term": "cycling"
     }
   ],
   "related_identifiers": [
@@ -75,5 +80,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "abc68eb9d92505b7bcabb335830803b39b1d1c920425dee952441de586ad83e0"
+  "source_hash": "7c6b06b4a8f74070622d2c689264a73005866db7667fc6df0cb80dae7fe75a69"
 }
