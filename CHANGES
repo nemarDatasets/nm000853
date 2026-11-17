@@ -1,3 +1,6 @@
+1.0.6
+  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+
 1.0.5
   - Name changed to "fNIRS cerebral oxygenation during submaximal cycling with music, an audiobook or no audio, pilot recordings (2023)" (was "fNIRS of cerebral responses to auditory stimuli during submaximal exercise (Chambers 2026)")
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
