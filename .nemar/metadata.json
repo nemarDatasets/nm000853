@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS cerebral oxygenation during submaximal cycling with music, an audiobook or no audio, pilot recordings (2023)",
-  "description": "Pilot fNIRS recordings of cerebral oxygenation (hemoglobin concentration changes) collected during submaximal cycling exercise under three auditory conditions: music, an audiobook, or no audio. The data were recorded with a continuous-wave Shimadzu fNIRS system in 3 subjects (7 recordings, about 3.1 hours) and support a registered report on the cerebral mechanisms of auditory effects during exercise. This copy is converted to BIDS-NIRS (SNIRF) from the public Zenodo release.",
-  "methods_description": "Continuous-wave fNIRS recorded with a Shimadzu FOIRE-3000/16 system (lasers at 780, 805 and 830 nm per the study protocol). Shimadzu text exports of oxy-, deoxy- and total hemoglobin were converted to SNIRF 1.1 with event markers as stimulus groups. Hemoglobin values are in mM·cm and no filtering or resampling was applied.",
+  "description": "Pilot functional near-infrared spectroscopy (fNIRS) recordings of cerebral oxygenation during submaximal cycling exercise under three auditory conditions: music, an audiobook, or no audio. The data support a registered report on the cerebral mechanisms underlying the effects of auditory stimuli on exercise. This copy contains 7 recordings from 3 subjects, converted to BIDS-NIRS (SNIRF) with hemoglobin concentration signals (HbO, HbR, HbT).",
+  "methods_description": "Recordings were acquired with a continuous-wave Shimadzu FOIRE-3000/16 fNIRS system (three lasers at 780, 805 and 830 nm per the study protocol) during submaximal cycling. Shimadzu text exports of hemoglobin values (mM·cm) were converted to SNIRF 1.1 without filtering or resampling, and marker codes were converted to events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,21 +17,23 @@
       "term": "cerebral oxygenation"
     },
     {
-      "term": "submaximal exercise"
-    },
-    {
-      "term": "cycling"
-    },
-    {
-      "term": "music"
-    },
-    {
-      "term": "audiobook"
-    },
-    {
-      "term": "Hemoglobins",
+      "term": "Exercise",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
+    },
+    {
+      "term": "Music",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009146"
+    },
+    {
+      "term": "auditory stimuli"
+    },
+    {
+      "term": "submaximal cycling"
+    },
+    {
+      "term": "registered report"
     }
   ],
   "related_identifiers": [
@@ -78,5 +80,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "7519525c9dacf4c26e5e3a5d2f6ae1f1a0ae6240d83127b86a5c8f3fe00cd483"
+  "source_hash": "b43bd6da1c94d10fa667816cc54a2d5b6dae46812db64f6894dcd4a23e60ab1d"
 }
