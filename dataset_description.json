@@ -28,5 +28,6 @@
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
   "EthicsApprovals": [
     "committee of the University of _____ (ref. D2021-001)"
-  ]
+  ],
+  "Version": "1.0.8"
 }
