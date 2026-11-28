@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise (fNIRS)",
-  "description": "Pilot functional near-infrared spectroscopy (fNIRS) recordings acquired with a continuous-wave Shimadzu FOIRE-3000/16 system during submaximal exercise with auditory stimuli. The data accompany a registered report on the cerebral mechanisms underlying the effects of auditory stimuli on exercise. This copy was converted to BIDS-NIRS (SNIRF) and contains 7 recordings from 3 subjects, with oxy- and deoxy-hemoglobin channels and event markers.",
-  "methods_description": "Recordings were made with a continuous-wave fNIRS system (FOIRE-3000/16, Shimadzu) using three lasers at 780, 805 and 830 nm. Hemoglobin concentration-length values (mM.cm) were exported as text tables and converted to SNIRF 1.1 without filtering or resampling. Event codes from the marker column became stimulus events.",
+  "description": "Pilot functional near-infrared spectroscopy (fNIRS) recordings accompanying a registered report on the cerebral mechanisms underlying the effects of auditory stimuli during submaximal exercise. The release contains oxygenated and deoxygenated haemoglobin concentration changes from 3 subjects across 7 recordings (about 3.1 hours), recorded with a Shimadzu FOIRE-3000/16 continuous-wave system and converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu FOIRE-3000/16 system (lasers at 780, 805 and 830 nm per the study protocol). Shimadzu text exports of haemoglobin changes (mM·cm) were converted unchanged to SNIRF 1.1, with event markers converted to stimulus events.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Blinded For Peer Review.": {}
   },
@@ -14,9 +14,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "Near-Infrared Spectroscopy"
     },
     {
       "term": "Exercise",
@@ -28,6 +26,9 @@
     },
     {
       "term": "cerebral oxygenation"
+    },
+    {
+      "term": "hemoglobin"
     },
     {
       "term": "registered report"
@@ -78,5 +79,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "f41fbe5618a3520bc051a04971162a34b6dba6d8cc1e798b9ceb5e5eb5293c0e"
+  "source_hash": "4d3063333af00e61fa5a543b2aad6770a03b07645e96df8c369cb8c589fa253b"
 }
