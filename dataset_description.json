@@ -1,7 +1,7 @@
 {
   "Name": "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise (fNIRS)",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Blinded For Peer Review."
@@ -12,6 +12,10 @@
     "https://doi.org/10.24072/pci.rr.101114"
   ],
   "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: Shimadzu LABNIRS/FOIRE text exports."
+    },
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "db69ab7eac",
@@ -29,5 +33,5 @@
   "EthicsApprovals": [
     "committee of the University of _____ (ref. D2021-001)"
   ],
-  "Version": "1.0.9"
+  "Version": "1.0.10"
 }
