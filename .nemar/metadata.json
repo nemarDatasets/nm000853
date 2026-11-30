@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise (fNIRS)",
-  "description": "Pilot functional near-infrared spectroscopy (fNIRS) recordings collected during submaximal cycle-ergometer exercise with auditory stimuli (music, audiobook, control). The dataset contains oxygenated and deoxygenated haemoglobin concentration changes from 3 participants across 7 recordings, recorded with a Shimadzu FOIRE-3000/16 system. It supports a registered report on the cerebral mechanisms underlying the effects of auditory stimuli on exercise, and is provided as a BIDS-NIRS conversion in SNIRF format.",
-  "methods_description": "Recordings were made with a Shimadzu FOIRE-3000/16 continuous-wave fNIRS system (780, 805 and 830 nm lasers, 10 Hz sampling, 26-channel probe layout with 11 sources and 15 detectors) during cycle ergometry at 5% above the first ventilatory threshold with music, audiobook or control conditions. Shimadzu LABNIRS text exports of HbO and HbR were converted unchanged to SNIRF 1.1 and BIDS.",
+  "description": "Pilot functional near-infrared spectroscopy (fNIRS) recordings of oxygenated and deoxygenated haemoglobin changes collected during submaximal cycle-ergometer exercise with auditory stimuli (music, audiobook, control). The data accompany a registered report on cerebral mechanisms underlying the effects of auditory stimuli on exercise. This BIDS-NIRS copy (SNIRF) contains 7 recordings from 3 participants, converted unchanged from the Zenodo release.",
+  "methods_description": "Recordings were made with a Shimadzu FOIRE-3000/16 fNIRS system (planned wavelengths 780, 805 and 830 nm, 10 Hz sampling) during cycle ergometry at 5% above the first ventilatory threshold. Shimadzu LABNIRS text exports with HbO and HbR concentration changes were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,7 +22,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
     },
     {
-      "term": "auditory stimulation"
+      "term": "auditory stimuli"
     },
     {
       "term": "cerebral oxygenation"
@@ -76,5 +76,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "810a1f0d572552d3cfd31af0c993a356d82b826e4c16c7652ae06c81257b79df"
+  "source_hash": "d1cb4a49dca4a8b6f36b8ec5a5b3d2ccc913dfa74a9b9bca6ce625e642b90546"
 }
