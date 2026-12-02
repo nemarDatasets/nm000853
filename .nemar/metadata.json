@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise",
-  "description": "Functional near-infrared spectroscopy (fNIRS) pilot data from a registered report on the cerebral mechanisms underlying the effects of auditory stimuli during submaximal exercise. The release contains oxygenated and deoxygenated haemoglobin concentration changes from 3 participants across 7 recordings (about 3.1 hours), recorded with a Shimadzu FOIRE-3000/16 system at 10 Hz. It is a BIDS-NIRS (SNIRF) conversion of the public Zenodo release, with signals unchanged.",
-  "methods_description": "Recordings were made with a Shimadzu FOIRE-3000/16 continuous-wave fNIRS system sampled at 10 Hz. The Stage 1 protocol describes three lasers at 780, 805 and 830 nm. The released pilot files contain only haemoglobin concentration changes (HbO, HbR, HbT). Shimadzu LABNIRS/FOIRE text exports were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
+  "description": "Pilot functional near-infrared spectroscopy (fNIRS) recordings accompanying a registered report on the cerebral mechanisms underlying the effects of auditory stimuli during submaximal exercise. The release contains oxygenated and deoxygenated haemoglobin concentration changes from 3 participants across 7 recordings (about 3.1 hours), converted to BIDS-NIRS (SNIRF). Event markers for stimulus presentation are included.",
+  "methods_description": "Data were recorded with a Shimadzu FOIRE-3000/16 continuous-wave fNIRS system at 10 Hz (laser wavelengths 780, 805 and 830 nm per the study protocol). Shimadzu LABNIRS/FOIRE text exports of HbO and HbR concentration changes were converted unchanged to SNIRF 1.1, with event markers written to events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -14,9 +14,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "Exercise",
@@ -24,7 +22,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
     },
     {
-      "term": "auditory stimuli"
+      "term": "auditory stimulation"
     },
     {
       "term": "cerebral oxygenation"
@@ -64,12 +62,8 @@
     "548 MB (35 files)"
   ],
   "formats": [
-    ".Rmd",
-    ".TXT",
-    ".docx",
     ".json",
     ".md",
-    ".pdf",
     ".py",
     ".sh",
     ".snirf",
@@ -77,5 +71,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "374397f3ff6f692eaaba31893e9aec711d56855d4ecdcfd105e2a3e4dcfc8a1d"
+  "source_hash": "3e6f5822dd5c3f194bb51686688c90ae4ff6ebd244cc611f19c97fec23b122c7"
 }
