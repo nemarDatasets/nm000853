@@ -1,4 +1,4 @@
-# Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise (fNIRS)
+# Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 ## Dataset type: derivative
@@ -8,6 +8,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 fNIRS pilot data for the associated registered
 
+
+## Citation and contact
+
+Blinded For Peer Review.. "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise". https://zenodo.org/record/8108750. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: zenodo (zenodo:8108750)
@@ -16,6 +21,17 @@ fNIRS pilot data for the associated registered
 - Creators (repository metadata): Blinded For Peer Review.
 - Publication year: 2023
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: committee of the University of _____ (ref. D2021-001).
+
+
+## At a glance
+
+- 3 participant(s); 7 SNIRF recording(s); task(s): unknown; device (sidecar): Shimadzu FOIRE-3000/16; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
