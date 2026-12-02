@@ -1,3 +1,7 @@
+1.0.14 2026-12-02
+  - Omitted 20 documents (.pdf/.docx) and redundant raw exports from sourcedata/zenodo_8108750/.
+  - Removed stale no-licence boilerplate and updated sourcedata/README.
+
 1.0.13 2026-12-02
   - Enrichment: Name 'Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise (fNIRS)' -> author title.
   - Enrichment: SourceDatasets DOI bare.

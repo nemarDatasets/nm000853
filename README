@@ -25,7 +25,7 @@ Blinded For Peer Review.. "Cerebral Mechanisms Underlying the Effects of Auditor
 
 ## Licence and ethics status (2026-12-01)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence declared by the source repository).
 - Ethics approvals recorded in dataset_description.json: committee of the University of _____ (ref. D2021-001).
 
 
@@ -85,7 +85,7 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/zenodo_8108750/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/zenodo_8108750/: provenance and manifest files from the source release (manuscript documents and redundant raw exports omitted; available at https://doi.org/10.5281/zenodo.8108750) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check FLAG (hbo: declared unit implies median SD 386 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 357 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); hbr: declared unit implies median SD 216 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout VARIES, 0 outlier recordings.
