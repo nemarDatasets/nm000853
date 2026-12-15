@@ -11,7 +11,7 @@ fNIRS pilot data for the associated registered
 
 ## Citation and contact
 
-Blinded For Peer Review.. "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise". https://zenodo.org/record/8108750. This deposit is a signal-identical BIDS conversion of that release.
+Blinded For Peer Review.. "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise". https://zenodo.org/record/8108750. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 
@@ -31,7 +31,7 @@ Blinded For Peer Review.. "Cerebral Mechanisms Underlying the Effects of Auditor
 
 ## At a glance
 
-- 3 participant(s); 7 SNIRF recording(s); task(s): unknown; device (sidecar): Shimadzu FOIRE-3000/16; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
+- 3 participant(s); 7 SNIRF recording(s); task(s): unknown; device (sidecar): Shimadzu FOIRE-3000/16; sampling 10.0 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 

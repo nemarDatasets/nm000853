@@ -26,7 +26,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.8108750",
-      "URL": "https://zenodo.org/record/8108750"
+      "URL": "https://zenodo.org/record/8108750",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite Blinded For Peer Review.. \"Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise\". https://zenodo.org/record/8108750, and this NEMAR deposit.",
