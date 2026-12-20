@@ -1,20 +1,60 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise",
-  "description": "Pilot functional near-infrared spectroscopy (fNIRS) data supporting a registered report on how auditory stimuli affect cerebral oxygenation during submaximal exercise. The release contains oxygenated and deoxygenated haemoglobin concentration changes from 3 participants across 7 recordings (about 3.1 hours), recorded with a Shimadzu FOIRE-3000/16 system at 10 Hz. This copy is converted to BIDS-NIRS (SNIRF) with the values left unchanged.",
-  "methods_description": "Recordings were made with a Shimadzu LABNIRS/FOIRE-3000/16 continuous-wave fNIRS system sampled at 10 Hz. The protocol describes three lasers at 780, 805 and 830 nm. The released pilot files hold only HbO and HbR concentration changes, exported as text tables and converted to SNIRF 1.1 without filtering or resampling. Stimulus event markers were converted to events.",
+  "description": "This dataset contains fNIRS pilot recordings of cerebral oxygenation (oxygenated and deoxygenated haemoglobin concentration changes) collected during submaximal exercise with auditory stimuli. It supports a registered report investigating the cerebral mechanisms underlying the effects of music and other auditory stimuli on exercise. The data comprise 7 recordings from 3 participants, acquired with a Shimadzu FOIRE-3000/16 system at 10 Hz and converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Recordings were acquired with a Shimadzu FOIRE-3000/16 continuous-wave fNIRS system sampled at 10 Hz. The study protocol uses three lasers at 780, 805 and 830 nm. Shimadzu text exports with haemoglobin concentration changes were converted unchanged to SNIRF, with event markers converted to stimulus events.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
-    "Blinded For Peer Review.": {}
+    "Blinded For Peer Review.": {},
+    "Ségolène M.R. Guérin": {
+      "orcid": "0000-0003-0990-9408",
+      "affiliations": [
+        {
+          "name": "Univ. Littoral Côte d’Opale, Univ. Artois, Univ. Lille, ULR 7369 – URePSSS – Unité de Recherche Pluridisciplinaire Sport Santé Société, Calais, France"
+        }
+      ]
+    },
+    "Costas I. Karageorghis": {
+      "orcid": "0000-0002-9368-0759",
+      "affiliations": [
+        {
+          "name": "Brunel University of London, Uxbridge, Middlesex, United Kingdom"
+        }
+      ]
+    },
+    "Marine R. Coeugnet": {
+      "orcid": "0000-0001-9363-3947",
+      "affiliations": [
+        {
+          "name": "Univ. Lille, UMR 9193 – SCALab – Sciences Cognitives et Sciences Affectives, Lille, France"
+        }
+      ]
+    },
+    "Marcelo Bigliassi": {
+      "orcid": "0000-0001-6940-9849",
+      "affiliations": [
+        {
+          "name": "Florida International University, Miami, FL, United States"
+        }
+      ]
+    },
+    "Yvonne N. Delevoye-Turrell": {
+      "orcid": "0000-0003-4034-3684",
+      "affiliations": [
+        {
+          "name": "Univ. Lille, UMR 9193 – SCALab – Sciences Cognitives et Sciences Affectives, Lille, France"
+        }
+      ]
+    }
   },
   "keywords": [
     {
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "NIRS"
     },
     {
       "term": "Exercise",
@@ -22,10 +62,20 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
     },
     {
-      "term": "auditory stimulation"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "auditory stimuli"
     },
     {
       "term": "cerebral oxygenation"
+    },
+    {
+      "term": "hemoglobin"
+    },
+    {
+      "term": "music"
     },
     {
       "term": "registered report"
@@ -51,6 +101,11 @@
       "identifier": "10.24072/pci.rr.101114",
       "identifier_type": "DOI",
       "relation_type": "References"
+    },
+    {
+      "identifier": "10.1162/imag.a.1166",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -62,6 +117,7 @@
     "548 MB (35 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -71,5 +127,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "1539ef386022ef5a6c979065e26381fbe9afe5bdf1b6f73df7376fe8faea21c2"
+  "source_hash": "67425bc4a49c07bd7f77a55c118c9d445a0897df5e94fa969b73256094a76a0a"
 }
