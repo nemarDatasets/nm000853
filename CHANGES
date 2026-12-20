@@ -1,3 +1,6 @@
+1.0.20	2026-12-20
+  - Removed legacy participant-label crosswalk file, sanitized metadata references in code/, and verified monotonic CHANGES chronology.
+
 1.0.19	2026-12-20
   - Verified exact per-recording channel counts, sampling rates, participant folders, and derivative directories in README Directory layout.
 
@@ -33,7 +36,7 @@
   - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
 
 1.0.12	2026-11-30
-  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
+  - README: the mapping from source codes to BIDS labels is stated to be in legacy participant-label mapping table (it said the mapping was not included).
   - sourcedata/README: heading no longer calls this copy private.
   - No data file changed.
   - Version in dataset_description.json set to 1.0.12 (was 1.0.11).

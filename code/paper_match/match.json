@@ -16,7 +16,7 @@
   "title": "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise",
   "source_kind": "repository record (DataCite / repository API + attached release documents)",
   "source_url": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750",
-  "indexed_text": "text/nm000853__9.txt",
+  "indexed_text": "upstream_text_record",
   "kind": "repository-record",
   "first_author": "Blinded For Peer Review.",
   "year": 2023,
@@ -31,7 +31,7 @@
     "deposit": "ReferencesAndLinks doi:10.5281/zenodo.8108750 and doi:10.24072/pci.rr.101114; sidecar notes 'recordings are pilot data (manuscript)'",
     "quote": "We ran a series of pilot tests to162 confirm that the proposed experimental protocol is logistically feasible",
     "location": "attached document Manuscript v2.pdf > Manuscript v2.pdf page 7",
-    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 7, paragraph 14 of text/nm000853__9.txt]"
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 7, paragraph 14 of upstream_text_record]"
    },
    {
     "what": "N",
@@ -39,7 +39,7 @@
     "deposit": "3 sub-* folders, 7 recordings",
     "quote": "Accordingly, a188 sample of 36 participants will be recruited for the proposed study.",
     "location": "attached document Manuscript v2.pdf > Manuscript v2.pdf page 8",
-    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 8, paragraph 15 of text/nm000853__9.txt]"
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 8, paragraph 15 of upstream_text_record]"
    },
    {
     "what": "task",
@@ -47,7 +47,7 @@
     "deposit": "TaskName unknown",
     "quote": "A continuous-wavefNIRS system will be used to record25 the prefrontal, motor, and parietal hemodynamic responses of 24 participants",
     "location": "attached document Manuscript v2.pdf > Manuscript v2.pdf page 2",
-    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 2, paragraph 9 of text/nm000853__9.txt]"
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 2, paragraph 9 of upstream_text_record]"
    },
    {
     "what": "device",
@@ -55,7 +55,7 @@
     "deposit": "Shimadzu; 10 Hz (5 files), 11 src / 15 det / 26 pairs in 5 files; SourceWavelengths 780/805/830",
     "quote": "Thus, a 26-channel model (11 sources and 15 detectors) will be designed",
     "location": "attached document Manuscript v2.pdf > Manuscript v2.pdf page 12",
-    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 of text/nm000853__9.txt]"
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 of upstream_text_record]"
    },
    {
     "what": "authors",
@@ -76,7 +76,7 @@
     "value": "Shimadzu",
     "quote": "(FOIRE-3000/16; Shimadzu, Kyoto)",
     "location": "attached document Manuscript v2.pdf > Manuscript v2.pdf page 12",
-    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 of text/nm000853__9.txt]"
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 of upstream_text_record]"
    },
    "verdict": "agree"
   },
@@ -87,7 +87,7 @@
     "value": "FOIRE-3000/16",
     "quote": "(FOIRE-3000/16; Shimadzu, Kyoto)",
     "location": "attached document Manuscript v2.pdf > Manuscript v2.pdf page 12",
-    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 of text/nm000853__9.txt]"
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 of upstream_text_record]"
    },
    "verdict": "fill"
   },
@@ -105,7 +105,7 @@
     ],
     "quote": "from three lasers (class 1M) at three wavelengths of 780, 805 and 830 nm",
     "location": "attached document Manuscript v2.pdf > Manuscript v2.pdf page 12",
-    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 of text/nm000853__9.txt]"
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 of upstream_text_record]"
    },
    "verdict": "disagree"
   },
@@ -123,7 +123,7 @@
     "value": 10,
     "quote": "The sampling frequency will be set at 10 Hz",
     "location": "attached document Manuscript v2.pdf > Manuscript v2.pdf page 12",
-    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 of text/nm000853__9.txt]"
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 of upstream_text_record]"
    },
    "verdict": "agree",
    "note": "planned setting"
@@ -142,7 +142,7 @@
     "value": 11,
     "quote": "Thus, a 26-channel model (11 sources and 15 detectors) will be designed",
     "location": "attached document Manuscript v2.pdf > Manuscript v2.pdf page 12",
-    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 of text/nm000853__9.txt]"
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 of upstream_text_record]"
    },
    "verdict": "agree",
    "note": "montage; the device has 16 sources and 16 detectors"
@@ -161,7 +161,7 @@
     "value": 15,
     "quote": "Thus, a 26-channel model (11 sources and 15 detectors) will be designed",
     "location": "attached document Manuscript v2.pdf > Manuscript v2.pdf page 12",
-    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 of text/nm000853__9.txt]"
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 of upstream_text_record]"
    },
    "verdict": "agree"
   },
@@ -179,7 +179,7 @@
     "value": 26,
     "quote": "Thus, a 26-channel model (11 sources and 15 detectors) will be designed",
     "location": "attached document Manuscript v2.pdf > Manuscript v2.pdf page 12",
-    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 of text/nm000853__9.txt]"
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 of upstream_text_record]"
    },
    "verdict": "agree"
   },
@@ -190,7 +190,7 @@
     "value": 30,
     "quote": "Adjacent sources and detectors of infrared light are ~3 cm apart.",
     "location": "attached document Manuscript v2.pdf > Manuscript v2.pdf page 12",
-    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 of text/nm000853__9.txt]"
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 of upstream_text_record]"
    },
    "verdict": "fill",
    "note": "~3 cm"
@@ -205,7 +205,7 @@
     "value": "10-20",
     "quote": "in accord with the International 10–20 system guidelines for standard electrode293 positions (Jasper, 1958)",
     "location": "attached document Manuscript v2.pdf > Manuscript v2.pdf page 12",
-    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 of text/nm000853__9.txt]"
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 of upstream_text_record]"
    },
    "verdict": "fill"
   },
@@ -216,7 +216,7 @@
     "value": "rigid fNIRS headset",
     "quote": "headset is rigid and does not facilitate customisation of optode positioning",
     "location": "attached document Manuscript v2.pdf > Manuscript v2.pdf page 12",
-    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 of text/nm000853__9.txt]"
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 of upstream_text_record]"
    },
    "verdict": "fill"
   },
@@ -232,7 +232,7 @@
     ],
     "quote": "bilateral dlPFC (Brodmann areas [BAs] 9 and 46), medial prefrontal cortex (BAs 10295 and 11), lateral parietal cortex (BA 39 and 40) and primary visual cortex (BA 17)",
     "location": "attached document Manuscript v2.pdf > Manuscript v2.pdf page 12",
-    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 of text/nm000853__9.txt]"
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20 of upstream_text_record]"
    },
    "verdict": "fill"
   }
@@ -242,13 +242,13 @@
    "value": "ethics committee of the University of _____ (name blinded for peer review)",
    "quote": "committee of the University of _____ (ref. D2021-001)",
    "location": "attached document Manuscript v2.pdf > Manuscript v2.pdf page 1",
-   "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 1, paragraph 8 of text/nm000853__9.txt]"
+   "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 1, paragraph 8 of upstream_text_record]"
   },
   "protocol_number": {
    "value": "D2021-001",
    "quote": "committee of the University of _____ (ref. D2021-001)",
    "location": "attached document Manuscript v2.pdf > Manuscript v2.pdf page 1",
-   "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 1, paragraph 8 of text/nm000853__9.txt]"
+   "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.8108750; attached document Manuscript v2.pdf > Manuscript v2.pdf page 1, paragraph 8 of upstream_text_record]"
   },
   "consent": null
  },
