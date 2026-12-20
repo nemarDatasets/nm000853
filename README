@@ -114,8 +114,7 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Directory layout
 
-- `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`: BIDS root metadata and official CC-BY-4.0 license text.
-- `sub-S01/ses-{A,C,M}/nirs/`, `sub-S02/ses-{A,C,M}/nirs/`, and `sub-p001/nirs/`: `7` `*_nirs.snirf` recordings and BIDS sidecars.
-- `sourcedata/` (7 text/TSV provenance files): `sourcedata/README`, `sourcedata/LICENCE-source.txt`, `sourcedata/subject_map.tsv`, `sourcedata/paper/{10.5281_zenodo.8108750.txt,LICENSE.txt}`, and `sourcedata/zenodo_8108750/{MANIFEST.tsv,EXCLUDED.tsv}`.
-- `code/`: BIDS conversion, processing, and quality-check scripts.
-- `derivatives/neuralreport/`: automated signal-quality summary.
+- `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-unknown_events.json`: BIDS root metadata, task event sidecars, and official `CC-BY-4.0` license text.
+- `sub-S01/ses-{A,C,M}/nirs/`, `sub-S02/ses-{A,C,M}/nirs/`, and `sub-p001/nirs/` (`3` participant folders, `6` session folders): `7` `*_nirs.snirf` recordings (`78`, `81`, or `105` channels at `5.26`, `7.69`, or `10` Hz) and BIDS sidecars.
+- `sourcedata/`: retained upstream provenance and manifest text files (see `sourcedata/README`).
+- `code/`: BIDS conversion and curation scripts.

@@ -1,7 +1,7 @@
 # Plain text of the repository record: Blinded For Peer Review. (first author) (2023). Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise. https://doi.org/10.5281/zenodo.8108750
 # Source of this copy: https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 (version n/a), retrieved n/a; source sha256 5a67dd67d8a8b7998bb2f6aba40889a975861cd05bae0a2db368cb99a0596f62.
 # Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-# Converted to plain text by the facts lane (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Converted to plain text during BIDS curation (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 # nm000853 paper 9
 # doi: 10.5281/zenodo.8108750

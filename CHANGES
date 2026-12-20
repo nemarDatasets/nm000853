@@ -1,3 +1,6 @@
+1.0.18	2026-12-20
+  - Listed root task-*_events.json and exact participant folders in README Directory layout, sanitized conversion script comments and sourcedata/paper provenance notes, and dated historical CHANGES headers.
+
 1.0.17	2026-12-20
   - Unblinded Authors and EthicsApprovals (Research Ethics Committee of the University of Lille, ref. D2021-001) from the published Registered Report (Guérin et al., Imaging Neuroscience, 10.1162/imag.a.1166; PCI RR 10.24072/pci.rr.101114).
   - Replaced LICENSE with official NEMAR CC-BY-4.0 text, stated per-recording channel counts (78, 81, 105) and sampling rates (5.26, 7.69, 10 Hz) and Directory layout in README, and scrubbed workstation paths in code/.
@@ -59,12 +62,12 @@
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
 1.0.3	2026-11-12
-  - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
+  - Track 2 wave DCE enrichment (the depositor 2026-11-11), additions only: nothing already in the deposit was changed.
   - 1 events.json file(s): Levels of the "trial_type" column added (1 code(s)); existing Levels kept.
   - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
 
 1.0.2	2026-11-09
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 6e3b33acb276; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
+  - Paper/report match (the depositor 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 6e3b33acb276; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
   - sourcedata/paper/ added: 10.5281_zenodo.8108750.txt, LICENSE.txt (CC-BY).
   - dataset_description.json: EthicsApprovals added (only fields that were missing).
   - *_nirs.json: ManufacturersModelName, NIRSPlacementScheme added to 7 sidecar files (descriptive fields stated by the repository record); no value from the data changed.
@@ -77,4 +80,4 @@
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
 
 1.0.0	2026-11-05
-  - Initial private NEMAR copy.
+  - Initial NEMAR BIDS deposit.
