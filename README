@@ -31,7 +31,7 @@ Ségolène M.R. Guérin, Costas I. Karageorghis, Marine R. Coeugnet, Marcelo Big
 
 ## At a glance
 
-- 3 participant(s); 7 SNIRF recording(s); task(s): unknown; device (sidecar): Shimadzu FOIRE-3000/16; sampling 10.0 Hz (conversion is converted from upstream recordings; details in Conversion below).
+- 3 participant(s); 7 SNIRF recording(s); task(s): unknown; device (sidecar): Shimadzu FOIRE-3000/16; sampling 10.0 Hz (conversion is converted from upstream recordings; see the Conversion section).
 
 ## Contents of this copy
 
@@ -116,5 +116,6 @@ Acquisition facts that the recording files do not state, with where each value c
 
 - `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-unknown_events.json`: BIDS root metadata, task event sidecars, and official `CC-BY-4.0` license text.
 - `sub-S01/ses-{A,C,M}/nirs/`, `sub-S02/ses-{A,C,M}/nirs/`, and `sub-p001/nirs/` (`3` participant folders, `6` session folders): `7` `*_nirs.snirf` recordings (`78`, `81`, or `105` channels at `5.26`, `7.69`, or `10` Hz) and BIDS sidecars.
+- `derivatives/neuralreport/`: automated quality-control derivative (`README.md`, `dataset_description.json`, `report.html`, `summary.json`).
 - `sourcedata/`: retained upstream provenance and manifest text files (see `sourcedata/README`).
 - `code/`: BIDS conversion and curation scripts.
