@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) pilot recordings acquired during submaximal exercise with auditory stimuli, collected for a registered report on the cerebral mechanisms underlying the effects of music and other auditory stimuli. It comprises oxygenated (HbO), deoxygenated (HbR) and total (HbT) haemoglobin concentration changes from 3 participants across 7 recordings, converted to BIDS-NIRS (SNIRF) from Shimadzu FOIRE-3000/16 exports. The data are a NEMAR copy of the public Zenodo release (originally deposited under a blinded author name for Stage-1 Registered Report review). The related full-study article (Guérin et al., Imaging Neuroscience, 10.1162/imag.a.1166, on exhaustive exercise) is a companion publication and not a data paper for this pilot dataset. Note: the declared haemoglobin unit (mM*cm) comes from a device convention; QC flags suggest the magnitudes are more consistent with µM.",
-  "methods_description": "Recordings were made with a Shimadzu FOIRE-3000/16 continuous-wave fNIRS system sampled at 10 Hz (protocol wavelengths 780, 805 and 830 nm). Shimadzu text exports of HbO/HbR/HbT were converted unchanged to SNIRF 1.1 and BIDS-NIRS, with event markers converted to stimulus events.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) pilot recordings acquired during submaximal exercise with auditory stimuli, deposited on Zenodo for a Stage-1 Registered Report on cerebral oxygenation (the related published Registered Report, https://doi.org/10.1162/imag.a.1166, concerns exhaustive exercise rather than the submaximal exercise recorded here). It provides oxygenated and deoxygenated haemoglobin concentration changes from 3 participants across 7 recordings, collected with a Shimadzu FOIRE-3000/16 system at 10 Hz. The Zenodo record was originally deposited under the placeholder creator name 'Blinded For Peer Review.' during Stage-1 review; the dataset authors are Guérin, Karageorghis, Coeugnet, Bigliassi and Delevoye-Turrell. The data are a NEMAR conversion of the public Zenodo release to BIDS-NIRS (SNIRF).",
+  "methods_description": "Recordings were made with a Shimadzu FOIRE-3000/16 fNIRS system sampled at 10 Hz. The study protocol describes three lasers at 780, 805 and 830 nm. The released Shimadzu LABNIRS/FOIRE text exports hold HbO and HbR concentration changes, which were converted unchanged to SNIRF 1.1 with event markers as stimulus events.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -54,27 +54,31 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH"
+      "term": "exercise"
     },
     {
-      "term": "Exercise",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "auditory stimuli"
-    },
-    {
-      "term": "music"
-    },
-    {
-      "term": "auditory perception"
+      "term": "auditory stimulation"
     },
     {
       "term": "cerebral oxygenation"
     },
     {
+      "term": "hemoglobin"
+    },
+    {
       "term": "registered report"
+    },
+    {
+      "term": "music"
+    },
+    {
+      "term": "submaximal exercise"
+    },
+    {
+      "term": "pilot data"
+    },
+    {
+      "term": "near-infrared spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -123,5 +127,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b944c3b04d48bf439c7f5965d89569ca8907665efb5753593f6836628078fd2c"
+  "source_hash": "072e93fc41f0da426f6f245b81fa2b8ea2ad4ca1a66f8b98c60ecbe47b572ea6"
 }
