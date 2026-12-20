@@ -13,6 +13,6 @@
  "size_gb": "0.44",
  "n_files": "20",
  "bids_compliant": "no",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/zenodo/8108750",
+ "local_path": "<PATH_TO_DATA>",
  "title": "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise"
 }

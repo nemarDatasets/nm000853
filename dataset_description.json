@@ -4,12 +4,17 @@
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Blinded For Peer Review."
+    "S\u00e9gol\u00e8ne M.R. Gu\u00e9rin",
+    "Costas I. Karageorghis",
+    "Marine R. Coeugnet",
+    "Marcelo Bigliassi",
+    "Yvonne N. Delevoye-Turrell"
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.5281/zenodo.8108750",
     "https://zenodo.org/record/8108750",
-    "https://doi.org/10.24072/pci.rr.101114"
+    "https://doi.org/10.24072/pci.rr.101114",
+    "https://doi.org/10.1162/imag.a.1166"
   ],
   "GeneratedBy": [
     {
@@ -17,7 +22,7 @@
       "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: Shimadzu LABNIRS/FOIRE text exports."
     },
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids",
       "Version": "db69ab7eac",
       "CodeURL": "https://github.com/nemarDatasets/nm000853/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
@@ -30,9 +35,9 @@
       "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite Blinded For Peer Review.. \"Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise\". https://zenodo.org/record/8108750, and this NEMAR deposit.",
+  "HowToAcknowledge": "Please cite Gu\u00e9rin, S. M. R., Karageorghis, C. I., Coeugnet, M. R., Bigliassi, M., & Delevoye-Turrell, Y. N., \"Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise\" (Zenodo v1, https://doi.org/10.5281/zenodo.8108750, originally deposited under 'Blinded For Peer Review.' for Stage-1 Registered Report review) and the published article in Imaging Neuroscience (https://doi.org/10.1162/imag.a.1166; PCI RR https://doi.org/10.24072/pci.rr.101114).",
   "EthicsApprovals": [
-    "committee of the University of _____ (ref. D2021-001)"
+    "Research Ethics Committee of the University of Lille (ref. D2021-001; published in Gu\u00e9rin et al., Imaging Neuroscience, https://doi.org/10.1162/imag.a.1166; blinded as 'committee of the University of _____ (ref. D2021-001)' in Stage-1 Zenodo record 10.5281/zenodo.8108750)"
   ],
-  "Version": "1.0.16"
+  "Version": "1.0.17"
 }

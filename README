@@ -11,7 +11,7 @@ fNIRS pilot data for the associated registered
 
 ## Citation and contact
 
-Blinded For Peer Review.. "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise". https://zenodo.org/record/8108750. This deposit is a converted from upstream recordings BIDS conversion of that release.
+Ségolène M.R. Guérin, Costas I. Karageorghis, Marine R. Coeugnet, Marcelo Bigliassi, and Yvonne N. Delevoye-Turrell. "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise" (Zenodo v1, https://doi.org/10.5281/zenodo.8108750; originally deposited as "Blinded For Peer Review." during Stage-1 Registered Report review; final published article in Imaging Neuroscience, https://doi.org/10.1162/imag.a.1166, PCI RR https://doi.org/10.24072/pci.rr.101114).
 
 ## Source
 
@@ -26,7 +26,7 @@ Blinded For Peer Review.. "Cerebral Mechanisms Underlying the Effects of Auditor
 ## Licence and ethics status (2026-12-01)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence declared by the source repository).
-- Ethics approvals recorded in dataset_description.json: committee of the University of _____ (ref. D2021-001).
+- Ethics approvals recorded in dataset_description.json: Research Ethics Committee of the University of Lille (ref. D2021-001; published in Guérin et al., Imaging Neuroscience, https://doi.org/10.1162/imag.a.1166; blinded as 'committee of the University of _____ (ref. D2021-001)' in Stage-1 Zenodo record 10.5281/zenodo.8108750).
 
 
 ## At a glance
@@ -106,3 +106,16 @@ Acquisition facts that the recording files do not state, with where each value c
 - HbO and HbR are in `/nirs/data1`, ordered by source-detector pair. No value was changed.
 - Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
 - All 7 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
+
+## Per-recording channel counts and sampling rates
+
+- **Participants, sessions & recordings:** `3` participant folders (`sub-S01`, `sub-S02` across `6` session folders `ses-A`, `ses-C`, `ses-M`, plus `sub-p001`), `7` Shimadzu SNIRF pilot recordings total.
+- **Sampling rates & channels per recording:** `5.26`, `7.69`, and `10` Hz (`10.0` Hz) across recordings, with `78`, `81`, and `105` BIDS channels per recording (`NIRSCWHBO`, `NIRSCWHBR`, and `MISC`/HbT channels).
+
+## Directory layout
+
+- `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`: BIDS root metadata and official CC-BY-4.0 license text.
+- `sub-S01/ses-{A,C,M}/nirs/`, `sub-S02/ses-{A,C,M}/nirs/`, and `sub-p001/nirs/`: `7` `*_nirs.snirf` recordings and BIDS sidecars.
+- `sourcedata/` (7 text/TSV provenance files): `sourcedata/README`, `sourcedata/LICENCE-source.txt`, `sourcedata/subject_map.tsv`, `sourcedata/paper/{10.5281_zenodo.8108750.txt,LICENSE.txt}`, and `sourcedata/zenodo_8108750/{MANIFEST.tsv,EXCLUDED.tsv}`.
+- `code/`: BIDS conversion, processing, and quality-check scripts.
+- `derivatives/neuralreport/`: automated signal-quality summary.

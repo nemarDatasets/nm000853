@@ -1,7 +1,7 @@
 {
  "id": "zenodo_8108750",
  "qc_version": "qc-1",
- "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/zenodo_8108750/bids",
+ "tree": "<PATH_TO_DATA>",
  "n_recordings": 7,
  "n_read": 7,
  "read_errors": [],
