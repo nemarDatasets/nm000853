@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) pilot recordings acquired during submaximal exercise with auditory stimuli, deposited on Zenodo for a Stage-1 Registered Report on cerebral oxygenation (the related published Registered Report, https://doi.org/10.1162/imag.a.1166, concerns exhaustive exercise rather than the submaximal exercise recorded here). It provides oxygenated and deoxygenated haemoglobin concentration changes from 3 participants across 7 recordings, collected with a Shimadzu FOIRE-3000/16 system at 10 Hz. The Zenodo record was originally deposited under the placeholder creator name 'Blinded For Peer Review.' during Stage-1 review; the dataset authors are Guérin, Karageorghis, Coeugnet, Bigliassi and Delevoye-Turrell. The data are a NEMAR conversion of the public Zenodo release to BIDS-NIRS (SNIRF).",
-  "methods_description": "Recordings were made with a Shimadzu FOIRE-3000/16 fNIRS system sampled at 10 Hz. The study protocol describes three lasers at 780, 805 and 830 nm. The released Shimadzu LABNIRS/FOIRE text exports hold HbO and HbR concentration changes, which were converted unchanged to SNIRF 1.1 with event markers as stimulus events.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) pilot recordings of oxygenated and deoxygenated haemoglobin concentration changes collected during submaximal exercise with auditory stimuli. It was gathered for a Registered Report on the cerebral mechanisms underlying the effects of music and other auditory stimuli on exercise. This BIDS-NIRS copy in SNIRF format covers 3 participants and 7 recordings acquired with a Shimadzu FOIRE-3000/16 system.",
+  "methods_description": "fNIRS was recorded with a Shimadzu FOIRE-3000/16 system at 10 Hz. The Stage 1 protocol specifies three laser wavelengths (780, 805 and 830 nm). The released files hold HbO and HbR concentration changes exported as Shimadzu text files. These were converted unchanged to SNIRF, with event markers written as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -53,31 +53,26 @@
       "term": "fNIRS"
     },
     {
-      "term": "exercise"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "auditory stimulation"
+      "term": "Exercise",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
+    },
+    {
+      "term": "auditory stimuli"
     },
     {
       "term": "cerebral oxygenation"
     },
     {
-      "term": "hemoglobin"
-    },
-    {
-      "term": "registered report"
-    },
-    {
       "term": "music"
     },
     {
-      "term": "submaximal exercise"
-    },
-    {
-      "term": "pilot data"
-    },
-    {
-      "term": "near-infrared spectroscopy"
+      "term": "Registered Report"
     }
   ],
   "related_identifiers": [
@@ -104,7 +99,7 @@
     {
       "identifier": "10.1162/imag.a.1166",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -126,5 +121,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "072e93fc41f0da426f6f245b81fa2b8ea2ad4ca1a66f8b98c60ecbe47b572ea6"
+  "source_hash": "9db27042084732ab0b4f8655d18a3564974465a9b7801a9129d7a95a379c7150"
 }
