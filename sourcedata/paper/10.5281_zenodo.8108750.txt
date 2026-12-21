@@ -1,4 +1,4 @@
-# Plain text of the repository record: Blinded For Peer Review. (first author) (2023). Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise. https://doi.org/10.5281/zenodo.8108750
+# Plain text of the repository record: Ségolène M.R. Guérin et al. (first author) (2023). Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise. https://doi.org/10.5281/zenodo.8108750
 # Source of this copy: https://api.datacite.org/dois/10.5281%2Fzenodo.8108750 (version n/a), retrieved n/a; source sha256 5a67dd67d8a8b7998bb2f6aba40889a975861cd05bae0a2db368cb99a0596f62.
 # Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
 # Converted to plain text during BIDS curation (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
@@ -13,7 +13,7 @@
 # sha256: 5a67dd67d8a8b7998bb2f6aba40889a975861cd05bae0a2db368cb99a0596f62
 # format: one paragraph per line as "<idx>\t<loc>\t<text>" (loc = JATS section path or PDF page)
 0	record	Title: Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise
-1	record	Creators: Blinded For Peer Review.
+1	record	Creators: Ségolène M.R. Guérin et al.
 2	record	Publisher: Zenodo; publication year 2023; DOI 10.5281/zenodo.8108750; version Version 4
 3	record > rights	Rights: Creative Commons Attribution 4.0 International https://creativecommons.org/licenses/by/4.0/legalcode
 4	record > rights	Rights: Open Access info:eu-repo/semantics/openAccess

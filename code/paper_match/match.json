@@ -18,7 +18,7 @@
   "source_url": "https://api.datacite.org/dois/10.5281%2Fzenodo.8108750",
   "indexed_text": "upstream_text_record",
   "kind": "repository-record",
-  "first_author": "Blinded For Peer Review.",
+  "first_author": "Ségolène M.R. Guérin et al.",
   "year": 2023,
   "licence_of_this_copy": "https://creativecommons.org/licenses/by/4.0/legalcode; info:eu-repo/semantics/openAccess"
  },
@@ -60,7 +60,7 @@
    {
     "what": "authors",
     "paper": "blinded for peer review (PCI RR recommendation by C. Chambers)",
-    "deposit": "Authors: Blinded For Peer Review."
+    "deposit": "Authors: Ségolène M.R. Guérin et al."
    }
   ],
   "note": "values are the planned protocol of the registered report; the release's recordings are pilot data"

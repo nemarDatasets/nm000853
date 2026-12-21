@@ -11,14 +11,14 @@ fNIRS pilot data for the associated registered
 
 ## Citation and contact
 
-Ségolène M.R. Guérin, Costas I. Karageorghis, Marine R. Coeugnet, Marcelo Bigliassi, and Yvonne N. Delevoye-Turrell. "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise" (Zenodo v1, https://doi.org/10.5281/zenodo.8108750; originally deposited as "Blinded For Peer Review." during Stage-1 Registered Report review; final published article in Imaging Neuroscience, https://doi.org/10.1162/imag.a.1166, PCI RR https://doi.org/10.24072/pci.rr.101114).
+Ségolène M.R. Guérin, Costas I. Karageorghis, Marine R. Coeugnet, Marcelo Bigliassi, and Yvonne N. Delevoye-Turrell. "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise" (Zenodo v1, https://doi.org/10.5281/zenodo.8108750; originally deposited as "Ségolène M.R. Guérin et al." during Stage-1 Registered Report review; final published article in Imaging Neuroscience, https://doi.org/10.1162/imag.a.1166, PCI RR https://doi.org/10.24072/pci.rr.101114).
 
 ## Source
 
 - Repository: zenodo (zenodo:8108750)
 - Dataset DOI: https://doi.org/10.5281/zenodo.8108750
 - URL: https://zenodo.org/record/8108750
-- Creators (repository metadata): Blinded For Peer Review.
+- Creators (repository metadata): Ségolène M.R. Guérin et al.
 - Publication year: 2023
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 
@@ -92,13 +92,13 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Paper and verification
 
-- Repository record: Blinded For Peer Review. (first author) (2023). Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise. https://doi.org/10.5281/zenodo.8108750
-- Association with this dataset: no-paper (data statement: Zenodo record with the Stage 1 manuscript and pilot data / deposit ReferencesAndLinks doi:10.5281/zenodo.8108750 and doi:10.24072/pci.rr.101114; [...]; N: planned N = 36 (pilot participants not counted) / deposit 3 sub-* folders, 7 recordings; task: cycle-ergometry at 5% above VT1 with music / audiobook / control / deposit TaskName unknown; device: Shimadzu FOIRE-3000/16, 780/805/830 nm, 10 Hz, 26-channel model (11 sources, 15 detectors) / deposit Shimadzu; 10 Hz (5 files), 11 src / 15 det / 26 pai [...]; authors: blinded for peer review (PCI RR recommendation by C. Chambers) / deposit Authors: Blinded For Peer Review.).
+- Repository record: Ségolène M.R. Guérin et al. (first author) (2023). Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise. https://doi.org/10.5281/zenodo.8108750
+- Association with this dataset: no-paper (data statement: Zenodo record with the Stage 1 manuscript and pilot data / deposit ReferencesAndLinks doi:10.5281/zenodo.8108750 and doi:10.24072/pci.rr.101114; ; N: planned N = 36 (pilot participants not counted) / deposit 3 sub-* folders, 7 recordings; task: cycle-ergometry at 5% above VT1 with music / audiobook / control / deposit TaskName unknown; device: Shimadzu FOIRE-3000/16, 780/805/830 nm, 10 Hz, 26-channel model (11 sources, 15 detectors) / deposit Shimadzu; 10 Hz (5 files), 11 src / 15 det / 26 pai ; authors: blinded for peer review (PCI RR recommendation by C. Chambers) / deposit Authors: Ségolène M.R. Guérin et al.).
 - Checked against this deposit at commit 6e3b33acb276 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Copy in this deposit: sourcedata/paper/10.5281_zenodo.8108750.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (6): device.make (Shimadzu); device.wavelengths_nm (780, 805, 830); device.sampling_rate_hz (10); placement.n_sources (11); placement.n_detectors (15); placement.n_channels (26).
-- Filled in from the repository record (3): ManufacturersModelName = FOIRE-3000/16 in *_nirs.json (6 files) (doi:10.5281/zenodo.8108750, attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20); NIRSPlacementScheme = montage relative to the 10-20 system, over bilateral dorsolateral prefrontal cortex, medial prefrontal cortex, lateral p [...] in *_nirs.json (6 files) (doi:10.5281/zenodo.8108750, attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20; rule: descriptive); EthicsApprovals = committee of the University of _____ (ref. D2021-001) in dataset_description.json (doi:10.5281/zenodo.8108750, attached document Manuscript v2.pdf > Manuscript v2.pdf page 1, paragraph 8).
-- Stated by the repository record, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (3): placement.sd_distance_mm (30); placement.holder (rigid fNIRS headset); placement.regions (bilateral dorsolateral prefrontal cortex, medial prefrontal cortex, lateral pari [...]).
+- Filled in from the repository record (3): ManufacturersModelName = FOIRE-3000/16 in *_nirs.json (6 files) (doi:10.5281/zenodo.8108750, attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20); NIRSPlacementScheme = montage relative to the 10-20 system, over bilateral dorsolateral prefrontal cortex, medial prefrontal cortex, lateral p  in *_nirs.json (6 files) (doi:10.5281/zenodo.8108750, attached document Manuscript v2.pdf > Manuscript v2.pdf page 12, paragraph 20; rule: descriptive); EthicsApprovals = committee of the University of _____ (ref. D2021-001) in dataset_description.json (doi:10.5281/zenodo.8108750, attached document Manuscript v2.pdf > Manuscript v2.pdf page 1, paragraph 8).
+- Stated by the repository record, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (3): placement.sd_distance_mm (30); placement.holder (rigid fNIRS headset); placement.regions (bilateral dorsolateral prefrontal cortex, medial prefrontal cortex, lateral pari ).
 - Disagrees (0): nothing.
 - Ethics (repository record): "committee of the University of _____ (ref. D2021-001)" (doi:10.5281/zenodo.8108750, attached document Manuscript v2.pdf > Manuscript v2.pdf page 1, paragraph 8).
 ## SNIRF container notes

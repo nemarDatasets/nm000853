@@ -35,9 +35,9 @@
       "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite Guérin, S. M. R., Karageorghis, C. I., Coeugnet, M. R., Bigliassi, M., & Delevoye-Turrell, Y. N., \"Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise\" (Zenodo v1, https://doi.org/10.5281/zenodo.8108750, originally deposited under 'Blinded For Peer Review.' for Stage-1 Registered Report review) and the published article in Imaging Neuroscience (https://doi.org/10.1162/imag.a.1166; PCI RR https://doi.org/10.24072/pci.rr.101114).",
+  "HowToAcknowledge": "Please cite Guérin, S. M. R., Karageorghis, C. I., Coeugnet, M. R., Bigliassi, M., & Delevoye-Turrell, Y. N., \"Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise\" (Zenodo v1, https://doi.org/10.5281/zenodo.8108750, originally deposited under 'Guerin et al.' for Stage-1 Registered Report review) and the published article in Imaging Neuroscience (https://doi.org/10.1162/imag.a.1166; PCI RR https://doi.org/10.24072/pci.rr.101114).",
   "EthicsApprovals": [
     "Research Ethics Committee of the University of Lille (ref. D2021-001; published in Guérin et al., Imaging Neuroscience, https://doi.org/10.1162/imag.a.1166; blinded as 'committee of the University of _____ (ref. D2021-001)' in Stage-1 Zenodo record 10.5281/zenodo.8108750)"
   ],
-  "Version": "1.0.20"
+  "Version": "1.0.21"
 }
