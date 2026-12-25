@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) pilot recordings collected to accompany a Registered Report on how auditory stimuli affect cerebral oxygenation during submaximal exercise. It includes oxygenated (HbO), deoxygenated (HbR) and total (HbT) haemoglobin concentration changes from 3 participants across 7 recordings (about 3.1 hours), acquired with a Shimadzu FOIRE-3000/16 system at 10 Hz. The data are converted to BIDS-NIRS (SNIRF) as a derivative copy of the public Zenodo release.",
-  "methods_description": "Recordings were made with a Shimadzu FOIRE-3000/16 continuous-wave fNIRS system sampled at 10 Hz. The protocol specified lasers at 780, 805 and 830 nm. Haemoglobin concentration changes (HbO, HbR, HbT) from the Shimadzu text exports were converted unchanged to SNIRF, with event markers converted to stimulus events.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) pilot recordings of oxygenated and deoxygenated haemoglobin concentration changes collected with a Shimadzu FOIRE-3000/16 system during submaximal exercise with auditory stimuli. It supports a registered report on the cerebral mechanisms underlying the effects of music and other auditory stimuli on exercise. The NEMAR copy comprises 7 recordings from 3 participants, converted to BIDS-NIRS (SNIRF) with the released haemoglobin values left unchanged.",
+  "methods_description": "Recordings were acquired with a Shimadzu FOIRE-3000/16 continuous-wave fNIRS system (lasers at 780, 805 and 830 nm per the study protocol), sampled at 10 Hz. The released text exports of haemoglobin concentration changes were converted to SNIRF 1.1 without filtering, resampling or rescaling. Event markers became stimulus events.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -53,25 +53,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "Exercise",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
     },
     {
       "term": "auditory stimuli"
     },
     {
+      "term": "music"
+    },
+    {
       "term": "cerebral oxygenation"
     },
     {
-      "term": "Registered Report"
+      "term": "registered report"
     }
   ],
   "related_identifiers": [
@@ -98,7 +94,7 @@
     {
       "identifier": "10.1162/imag.a.1166",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -120,5 +116,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "00f1b929b3ba1420804b7e2c8249a495c5195a923c8850c7ecc653afaab41996"
+  "source_hash": "4cdc77c408de8fa36e9d18b1d64541a12b63ed6e5974ae5013412e07e175c3f4"
 }
