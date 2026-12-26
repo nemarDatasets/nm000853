@@ -6,7 +6,6 @@ Scripts and records kept for reference.
 - processing/: config.py and fnirs_pipeline.py, an optional processing example for the recordings (see processing/README).
 - qc/: unit and channel checks (see qc/README).
 - review/: gate, validator and load-check records of the first conversion.
-- paper_match/: comparison of the metadata with the Stage 1 manuscript, made for an earlier version of this dataset.
 - pipeline/: scripts used to prepare and check the dataset.
 - track2/ and facts.json: provenance records of metadata added after conversion.
 - summary.json: conversion summary written by the converter.

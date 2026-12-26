@@ -1,3 +1,7 @@
+1.0.24	2026-12-26
+  - Removed the internal paper-match working notes from the code folder; the code overview no longer lists them.
+  - Quality report regenerated for the current recordings.
+
 1.0.23	2026-12-26
   - README recordings table now lists total channel counts alongside haemoglobin and total-haemoglobin channels, and states the seven recordings and their channel totals in words.
   - Earlier CHANGES entries reworded so paths of files no longer in this copy are described in words.
