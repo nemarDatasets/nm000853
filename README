@@ -33,15 +33,17 @@ The published article states: "The present protocol has been reviewed and accept
 
 ## Recordings
 
-| Recording | Sampling rate (Hz) | HbO + HbR channels | Total-Hb channels (MISC) | Source-detector pairs | Duration (s) |
-|---|---|---|---|---|---|
-| sub-S01 ses-A | 10 | 52 | 26 | 26 | 1763.70 |
-| sub-S01 ses-C | 10 | 52 | 26 | 26 | 1805.00 |
-| sub-S01 ses-M | 5.26 | 70 | 35 | 35 | 1804.43 |
-| sub-S02 ses-A | 10 | 52 | 26 | 26 | 1076.40 |
-| sub-S02 ses-C | 10 | 52 | 26 | 26 | 1133.00 |
-| sub-S02 ses-M | 10 | 52 | 26 | 26 | 1263.90 |
-| sub-p001 | 7.69 | 54 | 27 | 27 | 2262.13 |
+There are 7 recordings: 6 sessions from 2 participants (`sub-S01` and `sub-S02`, 3 sessions each) and 1 recording without a session label (`sub-p001`). Recordings have 78, 81 or 105 channels.
+
+| Recording | Sampling rate (Hz) | Channels in total | HbO + HbR channels | Total-Hb channels (MISC) | Source-detector pairs | Duration (s) |
+|---|---|---|---|---|---|---|
+| sub-S01 ses-A | 10 | 78 | 52 | 26 | 26 | 1763.70 |
+| sub-S01 ses-C | 10 | 78 | 52 | 26 | 26 | 1805.00 |
+| sub-S01 ses-M | 5.26 | 105 | 70 | 35 | 35 | 1804.43 |
+| sub-S02 ses-A | 10 | 78 | 52 | 26 | 26 | 1076.40 |
+| sub-S02 ses-C | 10 | 78 | 52 | 26 | 26 | 1133.00 |
+| sub-S02 ses-M | 10 | 78 | 52 | 26 | 26 | 1263.90 |
+| sub-p001 | 7.69 | 81 | 54 | 27 | 27 | 2262.13 |
 
 - Device: Shimadzu FOIRE-3000/16. The model and the wavelengths (780, 805 and 830 nm) come from the study protocol.
 - Events: 41 markers over the 7 recordings. Every marker has the code `1`, and the record does not state what each one marks.

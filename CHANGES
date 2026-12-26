@@ -1,3 +1,7 @@
+1.0.23	2026-12-26
+  - README recordings table now lists total channel counts alongside haemoglobin and total-haemoglobin channels, and states the seven recordings and their channel totals in words.
+  - Earlier CHANGES entries reworded so paths of files no longer in this copy are described in words.
+
 1.0.22	2026-12-26
   - Task label changed from unknown to cycling in file names and sidecars, following the study protocol (cycle ergometry); recordings unchanged.
   - SourceDatasets now cites Version 4 of Zenodo record 8108750 (was 1).
@@ -16,7 +20,7 @@
   - Verified exact per-recording channel counts, sampling rates, participant folders, and derivative directories in README Directory layout.
 
 1.0.18	2026-12-20
-  - Listed root task-*_events.json and exact participant folders in README Directory layout, sanitized conversion script comments and sourcedata/paper provenance notes, and dated historical CHANGES headers.
+  - Listed root task-*_events.json and exact participant folders in README Directory layout, sanitized conversion script comments and source-paper provenance notes, and dated historical CHANGES headers.
 
 1.0.17	2026-12-20
   - Unblinded Authors and EthicsApprovals (Research Ethics Committee of the University of Lille, ref. D2021-001) from the published Registered Report (Guérin et al., Imaging Neuroscience, 10.1162/imag.a.1166; PCI RR 10.24072/pci.rr.101114).
@@ -33,8 +37,8 @@
   - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
 
 1.0.14	2026-12-02
-  - Omitted 20 documents (.pdf/.docx) and redundant raw exports from sourcedata/zenodo_8108750/.
-  - Removed stale no-licence boilerplate and updated sourcedata/README.
+  - Omitted 20 documents (.pdf/.docx) and redundant raw exports from the source-files folder.
+  - Removed stale no-licence boilerplate and updated its README.
 
 1.0.13	2026-12-02
   - Enrichment: Name 'Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise (fNIRS)' -> author title.
@@ -48,7 +52,7 @@
 
 1.0.12	2026-11-30
   - README: the mapping from source codes to BIDS labels is stated to be in legacy participant-label mapping table (it said the mapping was not included).
-  - sourcedata/README: heading no longer calls this copy private.
+  - Source-files README: heading no longer calls this copy private.
   - No data file changed.
   - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
 
@@ -85,13 +89,13 @@
 
 1.0.2	2026-11-09
   - Paper/report match (the depositor 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 6e3b33acb276; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
-  - sourcedata/paper/ added: 10.5281_zenodo.8108750.txt, LICENSE.txt (CC-BY).
+  - Source-paper text added: 10.5281_zenodo.8108750.txt, LICENSE.txt (CC-BY).
   - dataset_description.json: EthicsApprovals added (only fields that were missing).
   - *_nirs.json: ManufacturersModelName, NIRSPlacementScheme added to 7 sidecar files (descriptive fields stated by the repository record); no value from the data changed.
   - code/facts.json: facts from the paper/report appended with their provenance.
 
 1.0.1	2026-11-05
-  - sourcedata/ added: the original release files exactly as downloaded (20 files, 442,355,575 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - sourcedata/ added: the original release files exactly as downloaded (20 files, 442,355,575 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes.
   - code/ added: converter snapshot db69ab7eac, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check FLAG (hbo: declared unit implies median SD 386 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 357 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); hbr: declared unit implies median SD 216 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout VARIES, 0 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
