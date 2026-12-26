@@ -3,7 +3,7 @@
   "pipeline_stage": "validated",
   "title": "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise",
   "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) pilot recordings of oxygenated and deoxygenated haemoglobin concentration changes collected with a Shimadzu FOIRE-3000/16 system during submaximal exercise with auditory stimuli. It supports a registered report on the cerebral mechanisms underlying the effects of music and other auditory stimuli on exercise. The NEMAR copy comprises 7 recordings from 3 participants, converted to BIDS-NIRS (SNIRF) with the released haemoglobin values left unchanged.",
-  "methods_description": "Recordings were acquired with a Shimadzu FOIRE-3000/16 continuous-wave fNIRS system (lasers at 780, 805 and 830 nm per the study protocol), sampled at 10 Hz. The released text exports of haemoglobin concentration changes were converted to SNIRF 1.1 without filtering, resampling or rescaling. Event markers became stimulus events.",
+  "methods_description": "Recordings were acquired with a Shimadzu FOIRE-3000/16 continuous-wave fNIRS system (lasers at 780, 805 and 830 nm per the study protocol), sampled at 5.26, 7.69 or 10 Hz. The released text exports of haemoglobin concentration changes were converted to SNIRF 1.1 without filtering, resampling or rescaling. Event markers became stimulus events.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {

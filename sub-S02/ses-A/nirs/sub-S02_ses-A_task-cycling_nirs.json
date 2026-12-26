@@ -1,10 +1,11 @@
 {
-  "TaskName": "unknown",
+  "TaskName": "cycling",
+  "TaskDescription": "Cycle-ergometer exercise, pilot test of the registered-report protocol (Zenodo record 8108750)",
   "SamplingFrequency": 10.0,
   "NIRSChannelCount": 52,
   "NIRSSourceOptodeCount": 11,
   "NIRSDetectorOptodeCount": 15,
-  "RecordingDuration": 1805.0,
+  "RecordingDuration": 1076.4,
   "RecordingType": "continuous",
   "MiscChannelCount": 26,
   "Manufacturer": "Shimadzu",

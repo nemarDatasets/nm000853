@@ -1,5 +1,6 @@
 {
-  "TaskName": "unknown",
+  "TaskName": "cycling",
+  "TaskDescription": "Cycle-ergometer exercise, pilot test of the registered-report protocol (Zenodo record 8108750)",
   "SamplingFrequency": 10.0,
   "NIRSChannelCount": 52,
   "NIRSSourceOptodeCount": 11,

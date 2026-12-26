@@ -37,13 +37,13 @@
     "uM": 7
    },
    "flag_examples": [
-    "sub-S01/ses-A/nirs/sub-S01_ses-A_task-unknown_nirs.snirf",
-    "sub-S01/ses-C/nirs/sub-S01_ses-C_task-unknown_nirs.snirf",
-    "sub-S01/ses-M/nirs/sub-S01_ses-M_task-unknown_nirs.snirf",
-    "sub-S02/ses-A/nirs/sub-S02_ses-A_task-unknown_nirs.snirf",
-    "sub-S02/ses-C/nirs/sub-S02_ses-C_task-unknown_nirs.snirf",
-    "sub-S02/ses-M/nirs/sub-S02_ses-M_task-unknown_nirs.snirf",
-    "sub-p001/nirs/sub-p001_task-unknown_nirs.snirf"
+    "sub-S01/ses-A/nirs/sub-S01_ses-A_task-cycling_nirs.snirf",
+    "sub-S01/ses-C/nirs/sub-S01_ses-C_task-cycling_nirs.snirf",
+    "sub-S01/ses-M/nirs/sub-S01_ses-M_task-cycling_nirs.snirf",
+    "sub-S02/ses-A/nirs/sub-S02_ses-A_task-cycling_nirs.snirf",
+    "sub-S02/ses-C/nirs/sub-S02_ses-C_task-cycling_nirs.snirf",
+    "sub-S02/ses-M/nirs/sub-S02_ses-M_task-cycling_nirs.snirf",
+    "sub-p001/nirs/sub-p001_task-cycling_nirs.snirf"
    ]
   },
   "hbr": {
@@ -78,13 +78,13 @@
     "mM": 1
    },
    "flag_examples": [
-    "sub-S01/ses-A/nirs/sub-S01_ses-A_task-unknown_nirs.snirf",
-    "sub-S01/ses-C/nirs/sub-S01_ses-C_task-unknown_nirs.snirf",
-    "sub-S01/ses-M/nirs/sub-S01_ses-M_task-unknown_nirs.snirf",
-    "sub-S02/ses-A/nirs/sub-S02_ses-A_task-unknown_nirs.snirf",
-    "sub-S02/ses-C/nirs/sub-S02_ses-C_task-unknown_nirs.snirf",
-    "sub-S02/ses-M/nirs/sub-S02_ses-M_task-unknown_nirs.snirf",
-    "sub-p001/nirs/sub-p001_task-unknown_nirs.snirf"
+    "sub-S01/ses-A/nirs/sub-S01_ses-A_task-cycling_nirs.snirf",
+    "sub-S01/ses-C/nirs/sub-S01_ses-C_task-cycling_nirs.snirf",
+    "sub-S01/ses-M/nirs/sub-S01_ses-M_task-cycling_nirs.snirf",
+    "sub-S02/ses-A/nirs/sub-S02_ses-A_task-cycling_nirs.snirf",
+    "sub-S02/ses-C/nirs/sub-S02_ses-C_task-cycling_nirs.snirf",
+    "sub-S02/ses-M/nirs/sub-S02_ses-M_task-cycling_nirs.snirf",
+    "sub-p001/nirs/sub-p001_task-cycling_nirs.snirf"
    ]
   }
  },

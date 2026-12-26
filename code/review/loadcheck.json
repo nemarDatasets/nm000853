@@ -4,7 +4,7 @@
  "checked": 7,
  "files": [
   {
-   "file": "sub-S01/ses-A/nirs/sub-S01_ses-A_task-unknown_nirs.snirf",
+   "file": "sub-S01/ses-A/nirs/sub-S01_ses-A_task-cycling_nirs.snirf",
    "warnings": [
     "Cannot set channel type for the following channels, as they are missing in the raw data: S10_D13 hbt, S11_D14 hbt, S11_D",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
@@ -89,7 +89,7 @@
    "problems": []
   },
   {
-   "file": "sub-S01/ses-C/nirs/sub-S01_ses-C_task-unknown_nirs.snirf",
+   "file": "sub-S01/ses-C/nirs/sub-S01_ses-C_task-cycling_nirs.snirf",
    "warnings": [
     "Cannot set channel type for the following channels, as they are missing in the raw data: S10_D13 hbt, S11_D14 hbt, S11_D",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
@@ -174,7 +174,7 @@
    "problems": []
   },
   {
-   "file": "sub-S01/ses-M/nirs/sub-S01_ses-M_task-unknown_nirs.snirf",
+   "file": "sub-S01/ses-M/nirs/sub-S01_ses-M_task-cycling_nirs.snirf",
    "warnings": [
     "Cannot set channel type for the following channels, as they are missing in the raw data: S10_D10 hbt, S10_D6 hbt, S10_D7",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
@@ -277,7 +277,7 @@
    "problems": []
   },
   {
-   "file": "sub-S02/ses-A/nirs/sub-S02_ses-A_task-unknown_nirs.snirf",
+   "file": "sub-S02/ses-A/nirs/sub-S02_ses-A_task-cycling_nirs.snirf",
    "warnings": [
     "Cannot set channel type for the following channels, as they are missing in the raw data: S10_D13 hbt, S11_D14 hbt, S11_D",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
@@ -362,7 +362,7 @@
    "problems": []
   },
   {
-   "file": "sub-S02/ses-C/nirs/sub-S02_ses-C_task-unknown_nirs.snirf",
+   "file": "sub-S02/ses-C/nirs/sub-S02_ses-C_task-cycling_nirs.snirf",
    "warnings": [
     "Cannot set channel type for the following channels, as they are missing in the raw data: S10_D13 hbt, S11_D14 hbt, S11_D",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
@@ -447,7 +447,7 @@
    "problems": []
   },
   {
-   "file": "sub-S02/ses-M/nirs/sub-S02_ses-M_task-unknown_nirs.snirf",
+   "file": "sub-S02/ses-M/nirs/sub-S02_ses-M_task-cycling_nirs.snirf",
    "warnings": [
     "Cannot set channel type for the following channels, as they are missing in the raw data: S10_D13 hbt, S11_D14 hbt, S11_D",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
@@ -532,7 +532,7 @@
    "problems": []
   },
   {
-   "file": "sub-p001/nirs/sub-p001_task-unknown_nirs.snirf",
+   "file": "sub-p001/nirs/sub-p001_task-cycling_nirs.snirf",
    "warnings": [
     "Cannot set channel type for the following channels, as they are missing in the raw data: S10_D10 hbt, S10_D11 hbt, S10_D",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",

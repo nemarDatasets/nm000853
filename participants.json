@@ -1,5 +1,5 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "Participant label. S01 and S02 are the codes used in the source record; p001 is the 2021 pilot recording, whose participant the record does not identify."
   }
 }
