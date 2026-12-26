@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise",
-  "description": "A derivative fNIRS dataset of seven pilot recordings of oxygenated and deoxygenated haemoglobin concentration changes during cycle ergometry, converted to BIDS-NIRS (SNIRF). The recordings come from pilot tests of a registered report on the effects of music, audiobook and no-audio conditions during submaximal exercise. They are not the main-study recordings.",
-  "methods_description": "Haemoglobin changes were recorded with a Shimadzu FOIRE-3000/16 fNIRS device (780, 805 and 830 nm) during cycle-ergometer exercise. The protocol had a 5-minute warm-up, a 1-minute transition, exercise at 5% above the first ventilatory threshold, then active and passive recovery. Haemoglobin text exports were converted to SNIRF without filtering, resampling, cropping or rescaling.",
+  "description": "A derivative fNIRS dataset containing seven pilot recordings of oxygenated and deoxygenated haemoglobin concentration changes during cycle ergometry with music, audiobook, or no-audio conditions. The recordings come from pilot tests of a registered report on the effects of auditory stimuli on cerebral oxygenation during submaximal exercise. They were converted to BIDS-NIRS (SNIRF) from Shimadzu FOIRE-3000/16 text exports in a Zenodo record, and are not the main-study recordings.",
+  "methods_description": "Haemoglobin concentration changes (HbO, HbR, total Hb) were recorded with a Shimadzu FOIRE-3000/16 fNIRS device (780, 805 and 830 nm) during cycle ergometry. The protocol had a 5-minute warm-up and a 1-minute transition, then exercise at 5% above the first ventilatory threshold, followed by active and passive recovery. Text exports were converted to SNIRF without filtering, resampling, cropping or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -53,18 +53,16 @@
       "term": "fNIRS"
     },
     {
-      "term": "cerebral oxygenation"
+      "term": "exercise"
     },
     {
-      "term": "Exercise",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
+      "term": "auditory stimuli"
     },
     {
       "term": "music"
     },
     {
-      "term": "audiobook"
+      "term": "cerebral oxygenation"
     },
     {
       "term": "cycle ergometry"
@@ -119,5 +117,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "042fb3f65dd9f47ccfb7db0f210dae859c7ae16d4764646fbb3ec3a1f6da7caa"
+  "source_hash": "f530cfaf0131168b8ee0c9d61d954ea0407ffc7e016c31780b03b2f06f78ee3f"
 }
