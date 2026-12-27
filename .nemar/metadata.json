@@ -1,12 +1,12 @@
 {
-  "version": "2.0",
+  "version": "1.0.27",
   "pipeline_stage": "validated",
   "authors": {
-    "Ségolène M.R. Guérin": {
+    "S\u00e9gol\u00e8ne M.R. Gu\u00e9rin": {
       "orcid": "0000-0003-0990-9408",
       "affiliations": [
         {
-          "name": "Univ. Littoral Côte d’Opale, Univ. Artois, Univ. Lille, ULR 7369 – URePSSS – Unité de Recherche Pluridisciplinaire Sport Santé Société, Calais, France"
+          "name": "Univ. Littoral C\u00f4te d\u2019Opale, Univ. Artois, Univ. Lille, ULR 7369 \u2013 URePSSS \u2013 Unit\u00e9 de Recherche Pluridisciplinaire Sport Sant\u00e9 Soci\u00e9t\u00e9, Calais, France"
         }
       ]
     },
@@ -22,7 +22,7 @@
       "orcid": "0000-0001-9363-3947",
       "affiliations": [
         {
-          "name": "Univ. Lille, UMR 9193 – SCALab – Sciences Cognitives et Sciences Affectives, Lille, France"
+          "name": "Univ. Lille, UMR 9193 \u2013 SCALab \u2013 Sciences Cognitives et Sciences Affectives, Lille, France"
         }
       ]
     },
@@ -38,7 +38,7 @@
       "orcid": "0000-0003-4034-3684",
       "affiliations": [
         {
-          "name": "Univ. Lille, UMR 9193 – SCALab – Sciences Cognitives et Sciences Affectives, Lille, France"
+          "name": "Univ. Lille, UMR 9193 \u2013 SCALab \u2013 Sciences Cognitives et Sciences Affectives, Lille, France"
         }
       ]
     }

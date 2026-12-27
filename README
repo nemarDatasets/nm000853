@@ -33,13 +33,13 @@ The published article states: "The present protocol has been reviewed and accept
 
 ## Recordings
 
-There are 7 recordings: 6 sessions from 2 participants (`sub-S01` and `sub-S02`, 3 sessions each) and 1 recording without a session label (`sub-p001`). Recordings have 78, 81 or 105 channels.
+There are 7 recordings: 6 sessions from 2 participants (`sub-S01` and `sub-S02`, 3 sessions each) and 1 recording without a session label (`sub-p001`). Recordings have 78, 81 or 70 channels.
 
 | Recording | Sampling rate (Hz) | Channels in total | HbO + HbR channels | Total-Hb channels (MISC) | Source-detector pairs | Duration (s) |
 |---|---|---|---|---|---|---|
 | sub-S01 ses-A | 10 | 78 | 52 | 26 | 26 | 1763.70 |
 | sub-S01 ses-C | 10 | 78 | 52 | 26 | 26 | 1805.00 |
-| sub-S01 ses-M | 5.26 | 105 | 70 | 35 | 35 | 1804.43 |
+| sub-S01 ses-M | 5.26 | 70 | 70 | 35 | 35 | 1804.43 |
 | sub-S02 ses-A | 10 | 78 | 52 | 26 | 26 | 1076.40 |
 | sub-S02 ses-C | 10 | 78 | 52 | 26 | 26 | 1133.00 |
 | sub-S02 ses-M | 10 | 78 | 52 | 26 | 26 | 1263.90 |
@@ -64,6 +64,6 @@ There are 7 recordings: 6 sessions from 2 participants (`sub-S01` and `sub-S02`,
 
 ## Channel QC
 
-All 7/7 SNIRF recordings were scanned across their full duration (index-matched to `*_channels.tsv`) for dead/flat signals (`zero_frac > 0.99` or `std == 0.0`). In `sub-S01/ses-M/nirs/sub-S01_ses-M_task-cycling_channels.tsv`, **6 dead/flat channels** (`S13_D9 hbo`, `S13_D9 hbr`, `S13_D10 hbo`, `S13_D10 hbr`, `S14_D10 hbo`, `S14_D10 hbr`, indices 54–59; `zero_frac=1.0, std=0.0`) were marked `status="bad"` with `status_description`.
+All 7/7 SNIRF recordings were scanned across their full duration (index-matched to `*_channels.tsv`) for dead/flat signals (`zero_frac > 0.99` or `std == 0.0`). Per-recording `*_channels.tsv` row counts are: **5 runs with 78 channels** (`sub-S01` `ses-A`/`ses-C` and `sub-S02` `ses-A`/`ses-C`/`ses-M`, `0` bad), **1 run with 81 channels** (`sub-p001`, `0` bad), and **1 run with 70 channels** (`sub-S01_ses-M`, padded from `48` to `70` rows to match all 70 columns of the SNIRF `data1` matrix).
 
-Per-recording channel counts from `*_channels.tsv`: [70, 78, 81] channels per recording (6 runs with 48 channels; `sub-S01/ses-M/nirs/sub-S01_ses-M_task-cycling` padded to all 70 SNIRF `data1` channels, with cols 54–59 marked `status="bad"`).
+In `sub-S01/ses-M/nirs/sub-S01_ses-M_task-cycling_channels.tsv`, **6 dead/flat channels** (`S14_D7 hbo` (col 54), `S14_D7 hbr` (col 55), `S14_D10 hbo` (col 56), `S14_D10 hbr` (col 57), `S14_D11 hbo` (col 58), `S14_D11 hbr` (col 59); `zero_frac=1.0, std=0.0`) are marked `status="bad"` with `status_description`.
