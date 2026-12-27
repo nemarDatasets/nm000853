@@ -1,3 +1,5 @@
+1.0.28	2026-12-27
+	- Fixed README recordings table breakdown for sub-S01_ses-M to match 70 channels and documented how the 22 padded rows (indices 48-69) were derived from SNIRF data1.
 1.0.27	2026-12-27
 	- Updated README recordings table (sub-S01_ses-M: 70 channels) and Channel QC to list exact per-recording counts [70, 78, 81] and exact bad-channel names/indices (cols 54-59) matching channels.tsv.
 1.0.26	2026-12-27
