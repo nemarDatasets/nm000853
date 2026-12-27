@@ -7,7 +7,7 @@
   "NIRSDetectorOptodeCount": 14,
   "RecordingDuration": 1804.43,
   "RecordingType": "continuous",
-  "MiscChannelCount": 0,
+  "MiscChannelCount": 35,
   "Manufacturer": "Shimadzu",
   "SourceWavelengths_nm": [
     780,
