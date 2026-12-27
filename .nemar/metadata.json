@@ -1,47 +1,12 @@
 {
-  "version": "1.0.28",
+  "version": "2.0",
   "pipeline_stage": "validated",
   "authors": {
-    "S\u00e9gol\u00e8ne M.R. Gu\u00e9rin": {
-      "orcid": "0000-0003-0990-9408",
-      "affiliations": [
-        {
-          "name": "Univ. Littoral C\u00f4te d\u2019Opale, Univ. Artois, Univ. Lille, ULR 7369 \u2013 URePSSS \u2013 Unit\u00e9 de Recherche Pluridisciplinaire Sport Sant\u00e9 Soci\u00e9t\u00e9, Calais, France"
-        }
-      ]
-    },
-    "Costas I. Karageorghis": {
-      "orcid": "0000-0002-9368-0759",
-      "affiliations": [
-        {
-          "name": "Brunel University of London, Uxbridge, Middlesex, United Kingdom"
-        }
-      ]
-    },
-    "Marine R. Coeugnet": {
-      "orcid": "0000-0001-9363-3947",
-      "affiliations": [
-        {
-          "name": "Univ. Lille, UMR 9193 \u2013 SCALab \u2013 Sciences Cognitives et Sciences Affectives, Lille, France"
-        }
-      ]
-    },
-    "Marcelo Bigliassi": {
-      "orcid": "0000-0001-6940-9849",
-      "affiliations": [
-        {
-          "name": "Florida International University, Miami, FL, United States"
-        }
-      ]
-    },
-    "Yvonne N. Delevoye-Turrell": {
-      "orcid": "0000-0003-4034-3684",
-      "affiliations": [
-        {
-          "name": "Univ. Lille, UMR 9193 \u2013 SCALab \u2013 Sciences Cognitives et Sciences Affectives, Lille, France"
-        }
-      ]
-    }
+    "Ségolène M.R. Guérin": {},
+    "Costas I. Karageorghis": {},
+    "Marine R. Coeugnet": {},
+    "Marcelo Bigliassi": {},
+    "Yvonne N. Delevoye-Turrell": {}
   },
   "related_identifiers": [
     {
@@ -92,32 +57,34 @@
     ".txt",
     ".yml"
   ],
-  "description": "A derivative fNIRS dataset of seven pilot recordings of oxygenated and deoxygenated haemoglobin concentration changes during cycle ergometry, converted to BIDS-NIRS (SNIRF) from a Zenodo deposit. The recordings come from pilot tests of a registered report comparing music, audiobook and no-audio conditions during submaximal exercise. They cover 3 participant labels and were acquired with a Shimadzu FOIRE-3000/16 system; they are not the main-study recordings.",
-  "methods_description": "Haemoglobin concentration changes (HbO, HbR, total Hb) were recorded with a Shimadzu FOIRE-3000/16 fNIRS device (780, 805 and 830 nm) during cycle-ergometer exercise: a 5-minute warm-up, a 1-minute transition, exercise at 5% above the first ventilatory threshold, then active and passive recovery. Sessions correspond to audiobook, control and music conditions. Text exports were converted to SNIRF without filtering, resampling or rescaling.",
+  "description": "A derivative fNIRS dataset of seven pilot recordings of oxygenated and deoxygenated haemoglobin concentration changes measured during submaximal cycle ergometry. The recordings come from the pilot tests of a registered report comparing music, audiobook and no-audio conditions during exercise. They were converted to BIDS-NIRS (SNIRF) from the haemoglobin text exports of a Zenodo record. The recordings are not main-study data.",
+  "methods_description": "Haemoglobin changes were recorded with a Shimadzu FOIRE-3000/16 fNIRS system (780, 805 and 830 nm) during cycle-ergometer exercise. The protocol had a 5-minute warm-up and a 1-minute transition, followed by exercise at 5% above the first ventilatory threshold, then active and passive recovery. Text exports were converted to SNIRF without filtering, resampling, cropping or rescaling.",
   "keywords": [
     {
       "term": "fNIRS"
     },
     {
-      "term": "exercise"
+      "term": "Exercise",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
     },
     {
-      "term": "auditory stimulation"
-    },
-    {
-      "term": "music"
+      "term": "Music",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009146"
     },
     {
       "term": "cerebral oxygenation"
     },
     {
+      "term": "auditory stimuli"
+    },
+    {
       "term": "cycle ergometry"
     },
     {
-      "term": "Hemoglobins",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
+      "term": "registered report"
     }
   ],
-  "source_hash": "b50da10af6e145711372f8efd9ada8cb6f631feb7c8955864f51ea238d449811"
+  "source_hash": "b3e1cf3504f2f2fcd84721799e7df3031b98043cc50081e03e74e179752d0607"
 }
