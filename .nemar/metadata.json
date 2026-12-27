@@ -1,13 +1,80 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise",
+  "description": "A derivative fNIRS dataset of seven pilot recordings of oxygenated and deoxygenated haemoglobin changes during cycle ergometry, converted to BIDS-NIRS (SNIRF) from a Zenodo record. The recordings come from pilot tests of a registered report on the effects of music, audiobook and no-audio conditions on cerebral oxygenation during submaximal exercise. They are not the main-study recordings.",
+  "methods_description": "Recordings were acquired with a Shimadzu FOIRE-3000/16 fNIRS device (780, 805 and 830 nm) during cycle-ergometer exercise: a 5-minute warm-up, a 1-minute transition, exercise at 5% above the first ventilatory threshold, then active and passive recovery. Sessions covered audiobook, control (no audio) and music conditions. Haemoglobin text exports were converted to SNIRF without filtering, resampling, cropping or rescaling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
-    "Ségolène M.R. Guérin": {},
-    "Costas I. Karageorghis": {},
-    "Marine R. Coeugnet": {},
-    "Marcelo Bigliassi": {},
-    "Yvonne N. Delevoye-Turrell": {}
+    "Ségolène M.R. Guérin": {
+      "orcid": "0000-0003-0990-9408",
+      "affiliations": [
+        {
+          "name": "Univ. Littoral Côte d’Opale, Univ. Artois, Univ. Lille, ULR 7369 – URePSSS – Unité de Recherche Pluridisciplinaire Sport Santé Société, Calais, France"
+        }
+      ]
+    },
+    "Costas I. Karageorghis": {
+      "orcid": "0000-0002-9368-0759",
+      "affiliations": [
+        {
+          "name": "Brunel University of London, Uxbridge, Middlesex, United Kingdom"
+        }
+      ]
+    },
+    "Marine R. Coeugnet": {
+      "orcid": "0000-0001-9363-3947",
+      "affiliations": [
+        {
+          "name": "Univ. Lille, UMR 9193 – SCALab – Sciences Cognitives et Sciences Affectives, Lille, France"
+        }
+      ]
+    },
+    "Marcelo Bigliassi": {
+      "orcid": "0000-0001-6940-9849",
+      "affiliations": [
+        {
+          "name": "Florida International University, Miami, FL, United States"
+        }
+      ]
+    },
+    "Yvonne N. Delevoye-Turrell": {
+      "orcid": "0000-0003-4034-3684",
+      "affiliations": [
+        {
+          "name": "Univ. Lille, UMR 9193 – SCALab – Sciences Cognitives et Sciences Affectives, Lille, France"
+        }
+      ]
+    }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Exercise",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
+    },
+    {
+      "term": "cerebral oxygenation"
+    },
+    {
+      "term": "Music",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009146"
+    },
+    {
+      "term": "audiobook"
+    },
+    {
+      "term": "cycle ergometry"
+    },
+    {
+      "term": "registered report"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.8108750",
@@ -35,14 +102,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "548 MB (35 files)"
   ],
@@ -57,34 +121,5 @@
     ".txt",
     ".yml"
   ],
-  "description": "A derivative fNIRS dataset of seven pilot recordings of oxygenated and deoxygenated haemoglobin concentration changes measured during submaximal cycle ergometry. The recordings come from the pilot tests of a registered report comparing music, audiobook and no-audio conditions during exercise. They were converted to BIDS-NIRS (SNIRF) from the haemoglobin text exports of a Zenodo record. The recordings are not main-study data.",
-  "methods_description": "Haemoglobin changes were recorded with a Shimadzu FOIRE-3000/16 fNIRS system (780, 805 and 830 nm) during cycle-ergometer exercise. The protocol had a 5-minute warm-up and a 1-minute transition, followed by exercise at 5% above the first ventilatory threshold, then active and passive recovery. Text exports were converted to SNIRF without filtering, resampling, cropping or rescaling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Exercise",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
-    },
-    {
-      "term": "Music",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009146"
-    },
-    {
-      "term": "cerebral oxygenation"
-    },
-    {
-      "term": "auditory stimuli"
-    },
-    {
-      "term": "cycle ergometry"
-    },
-    {
-      "term": "registered report"
-    }
-  ],
-  "source_hash": "b3e1cf3504f2f2fcd84721799e7df3031b98043cc50081e03e74e179752d0607"
+  "source_hash": "a5e18c8bfff26aacfac4daab376ea60056770a7d2248be390dc483c4bf305989"
 }
