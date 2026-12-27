@@ -1,13 +1,48 @@
 {
-  "version": "1.0.26",
+  "version": "2.0",
   "pipeline_stage": "validated",
-  "authors": [
-    "S\u00e9gol\u00e8ne M.R. Gu\u00e9rin",
-    "Costas I. Karageorghis",
-    "Marine R. Coeugnet",
-    "Marcelo Bigliassi",
-    "Yvonne N. Delevoye-Turrell"
-  ],
+  "authors": {
+    "Ségolène M.R. Guérin": {
+      "orcid": "0000-0003-0990-9408",
+      "affiliations": [
+        {
+          "name": "Univ. Littoral Côte d’Opale, Univ. Artois, Univ. Lille, ULR 7369 – URePSSS – Unité de Recherche Pluridisciplinaire Sport Santé Société, Calais, France"
+        }
+      ]
+    },
+    "Costas I. Karageorghis": {
+      "orcid": "0000-0002-9368-0759",
+      "affiliations": [
+        {
+          "name": "Brunel University of London, Uxbridge, Middlesex, United Kingdom"
+        }
+      ]
+    },
+    "Marine R. Coeugnet": {
+      "orcid": "0000-0001-9363-3947",
+      "affiliations": [
+        {
+          "name": "Univ. Lille, UMR 9193 – SCALab – Sciences Cognitives et Sciences Affectives, Lille, France"
+        }
+      ]
+    },
+    "Marcelo Bigliassi": {
+      "orcid": "0000-0001-6940-9849",
+      "affiliations": [
+        {
+          "name": "Florida International University, Miami, FL, United States"
+        }
+      ]
+    },
+    "Yvonne N. Delevoye-Turrell": {
+      "orcid": "0000-0003-4034-3684",
+      "affiliations": [
+        {
+          "name": "Univ. Lille, UMR 9193 – SCALab – Sciences Cognitives et Sciences Affectives, Lille, France"
+        }
+      ]
+    }
+  },
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.8108750",
@@ -57,36 +92,32 @@
     ".txt",
     ".yml"
   ],
-  "description": "A derivative fNIRS dataset of seven pilot recordings of oxygenated and deoxygenated haemoglobin changes during submaximal cycle ergometry. The recordings come from the pilot tests of a registered report comparing music, audiobook and no-audio conditions. They were converted to BIDS-NIRS (SNIRF) from the haemoglobin text exports of a Zenodo record and are not the main-study recordings.",
-  "methods_description": "Haemoglobin concentration changes (HbO, HbR, total Hb) were recorded with a Shimadzu FOIRE-3000/16 fNIRS system (780, 805 and 830 nm) during cycle ergometry. The protocol had a 5-minute warm-up, a 1-minute transition, exercise at 5% above the first ventilatory threshold, then active and passive recovery. Text exports were converted to SNIRF without filtering, resampling or rescaling.",
+  "description": "A derivative fNIRS dataset of seven pilot recordings of oxygenated and deoxygenated haemoglobin changes during submaximal cycle ergometry. The recordings come from the pilot tests of a registered report comparing music, audiobook and no-audio conditions during exercise, and were converted to BIDS-NIRS (SNIRF) from the Zenodo release. They are not the main-study recordings.",
+  "methods_description": "Haemoglobin concentration changes were recorded with a Shimadzu FOIRE-3000/16 fNIRS device (780, 805 and 830 nm) during cycle ergometry. The protocol had a 5-minute warm-up and a 1-minute transition, then exercise at 5% above the first ventilatory threshold, then active and passive recovery. Three conditions were used: audiobook, control without audio, and music. Shimadzu text exports of HbO, HbR and total Hb were converted to SNIRF without filtering, resampling, cropping or rescaling.",
   "keywords": [
     {
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Exercise",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
-    },
-    {
-      "term": "auditory stimuli"
-    },
-    {
-      "term": "music"
+      "term": "exercise"
     },
     {
       "term": "cerebral oxygenation"
     },
     {
+      "term": "music"
+    },
+    {
+      "term": "auditory stimuli"
+    },
+    {
       "term": "cycle ergometry"
+    },
+    {
+      "term": "Hemoglobins",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
     }
   ],
-  "source_hash": "061d8adb84c9d6fa20aa790c9954cc31423017ca59d4e0401de31dcb54c57a67",
-  "name": "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise"
+  "source_hash": "d790acea12376b5e2528d1c5fc778717973ac1aed71a1cdc27cdb0de4ecbb39a"
 }
