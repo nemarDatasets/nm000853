@@ -47,3 +47,25 @@ S13_D6 hbo	NIRSCWHBO	S13	D6	n/a	mM.cm	good
 S13_D6 hbr	NIRSCWHBR	S13	D6	n/a	mM.cm	good	
 S10_D10 hbo	NIRSCWHBO	S10	D10	n/a	mM.cm	good	
 S10_D10 hbr	NIRSCWHBR	S10	D10	n/a	mM.cm	good	
+S13_D6 hbo	NIRSCWHBO	S13	D6	n/a	M	good	n/a
+S13_D6 hbr	NIRSCWHBR	S13	D6	n/a	M	good	n/a
+S13_D9 hbo	NIRSCWHBO	S13	D9	n/a	M	good	n/a
+S13_D9 hbr	NIRSCWHBR	S13	D9	n/a	M	good	n/a
+S13_D10 hbo	NIRSCWHBO	S13	D10	n/a	M	good	n/a
+S13_D10 hbr	NIRSCWHBR	S13	D10	n/a	M	good	n/a
+S14_D7 hbo	NIRSCWHBO	S14	D7	n/a	M	bad	dead/flat SNIRF channel across full recording (std=0, zero_frac=1.000)
+S14_D7 hbr	NIRSCWHBR	S14	D7	n/a	M	bad	dead/flat SNIRF channel across full recording (std=0, zero_frac=1.000)
+S14_D10 hbo	NIRSCWHBO	S14	D10	n/a	M	bad	dead/flat SNIRF channel across full recording (std=0, zero_frac=1.000)
+S14_D10 hbr	NIRSCWHBR	S14	D10	n/a	M	bad	dead/flat SNIRF channel across full recording (std=0, zero_frac=1.000)
+S14_D11 hbo	NIRSCWHBO	S14	D11	n/a	M	bad	dead/flat SNIRF channel across full recording (std=0, zero_frac=1.000)
+S14_D11 hbr	NIRSCWHBR	S14	D11	n/a	M	bad	dead/flat SNIRF channel across full recording (std=0, zero_frac=1.000)
+S15_D8 hbo	NIRSCWHBO	S15	D8	n/a	M	good	n/a
+S15_D8 hbr	NIRSCWHBR	S15	D8	n/a	M	good	n/a
+S15_D11 hbo	NIRSCWHBO	S15	D11	n/a	M	good	n/a
+S15_D11 hbr	NIRSCWHBR	S15	D11	n/a	M	good	n/a
+S15_D12 hbo	NIRSCWHBO	S15	D12	n/a	M	good	n/a
+S15_D12 hbr	NIRSCWHBR	S15	D12	n/a	M	good	n/a
+S16_D13 hbo	NIRSCWHBO	S16	D13	n/a	M	good	n/a
+S16_D13 hbr	NIRSCWHBR	S16	D13	n/a	M	good	n/a
+S16_D14 hbo	NIRSCWHBO	S16	D14	n/a	M	good	n/a
+S16_D14 hbr	NIRSCWHBR	S16	D14	n/a	M	good	n/a

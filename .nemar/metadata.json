@@ -1,13 +1,13 @@
 {
-  "version": "2.0",
+  "version": "1.0.26",
   "pipeline_stage": "validated",
-  "authors": {
-    "Ségolène M.R. Guérin": {},
-    "Costas I. Karageorghis": {},
-    "Marine R. Coeugnet": {},
-    "Marcelo Bigliassi": {},
-    "Yvonne N. Delevoye-Turrell": {}
-  },
+  "authors": [
+    "S\u00e9gol\u00e8ne M.R. Gu\u00e9rin",
+    "Costas I. Karageorghis",
+    "Marine R. Coeugnet",
+    "Marcelo Bigliassi",
+    "Yvonne N. Delevoye-Turrell"
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.8108750",
@@ -87,5 +87,6 @@
       "term": "cycle ergometry"
     }
   ],
-  "source_hash": "061d8adb84c9d6fa20aa790c9954cc31423017ca59d4e0401de31dcb54c57a67"
+  "source_hash": "061d8adb84c9d6fa20aa790c9954cc31423017ca59d4e0401de31dcb54c57a67",
+  "name": "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise"
 }
