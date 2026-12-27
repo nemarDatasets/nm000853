@@ -61,3 +61,7 @@ There are 7 recordings: 6 sessions from 2 participants (`sub-S01` and `sub-S02`,
 - `task-cycling_events.json`: description of the event columns.
 - `derivatives/neuralreport/`: automated signal quality report.
 - `code/`: conversion, processing and quality-check scripts, kept for reference (see `code/README`).
+
+## Channel QC
+
+All 7/7 SNIRF recordings were scanned across their full duration (index-matched to `*_channels.tsv`) for dead/flat signals (`zero_frac > 0.99` or `std == 0.0`). In `sub-S01/ses-M/nirs/sub-S01_ses-M_task-cycling_channels.tsv`, **6 dead/flat channels** (`S13_D9 hbo`, `S13_D9 hbr`, `S13_D10 hbo`, `S13_D10 hbr`, `S14_D10 hbo`, `S14_D10 hbr`, indices 54–59; `zero_frac=1.0, std=0.0`) were marked `status="bad"` with `status_description`.

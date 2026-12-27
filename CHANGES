@@ -1,3 +1,5 @@
+1.0.25	2026-12-27
+	- Marked 6 dead/flat SNIRF channels (zero_frac=1.0, std=0.0, indices 54-59) as status=bad in sub-S01/ses-M/nirs/sub-S01_ses-M_task-cycling_channels.tsv; documented in README.md.
 1.0.24	2026-12-26
   - Removed the internal paper-match working notes from the code folder; the code overview no longer lists them.
   - Quality report regenerated for the current recordings.
