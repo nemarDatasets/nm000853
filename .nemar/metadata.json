@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise",
-  "description": "A derivative fNIRS dataset of seven pilot recordings of oxygenated (HbO) and deoxygenated (HbR) haemoglobin concentration changes during cycle ergometry. The recordings come from pilot tests of a registered report on the effects of music, audiobook and no-audio conditions during submaximal exercise. They were converted to BIDS-NIRS (SNIRF) from the Zenodo record's text exports and are not main-study recordings.",
-  "methods_description": "Haemoglobin concentration changes were recorded with a Shimadzu FOIRE-3000/16 fNIRS device (780, 805 and 830 nm) during cycle-ergometer exercise. The protocol comprised a 5-minute warm-up, a 1-minute transition, exercise at 5% above the first ventilatory threshold, then active and passive recovery. Conditions were audiobook, control without audio, and music. Text exports were written to SNIRF with no filtering, resampling, cropping or rescaling.",
+  "title": "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise: seven fNIRS pilot recordings during cycling",
+  "description": "This derivative fNIRS dataset contains seven pilot recordings of oxygenated and deoxygenated haemoglobin changes during submaximal cycle ergometry. The recordings come from pilot tests for a registered report on the effects of music, audiobook and no-audio conditions on cerebral oxygenation during exercise. Data were converted to BIDS-NIRS (SNIRF) from the haemoglobin text exports of a Zenodo record, without further filtering or resampling.",
+  "methods_description": "Recordings were acquired with a Shimadzu FOIRE-3000/16 fNIRS device (780, 805 and 830 nm) during cycle ergometry. The protocol had a 5-minute warm-up, a 1-minute transition, exercise at 5% above the first ventilatory threshold, then active and passive recovery. Sampling rates ranged from 5.26 to 10 Hz, and HbO, HbR and total haemoglobin were stored in SNIRF files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -59,16 +59,18 @@
       "term": "exercise"
     },
     {
-      "term": "music"
-    },
-    {
       "term": "auditory stimuli"
     },
     {
-      "term": "cycle ergometry"
+      "term": "music"
     },
     {
-      "term": "registered report"
+      "term": "cycling"
+    },
+    {
+      "term": "Hemoglobins",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
     }
   ],
   "related_identifiers": [
@@ -104,7 +106,7 @@
     "nirs"
   ],
   "sizes": [
-    "548 MB (35 files)"
+    "62.89 MB (8 files)"
   ],
   "formats": [
     ".html",
@@ -117,5 +119,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c4baf86598abf0d58640f0b0dff53d4b5adf4074baeefe61ec194e33a552a17e"
+  "source_hash": "46232cec8e74be843c30bdd73f7d50e79de786bb64685c1851e561bc6c59911c"
 }
