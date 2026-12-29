@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-27T22:05:07+00:00",
   "dataset_id": "nm000853",
-  "dataset_title": "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise",
+  "dataset_title": "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise: seven fNIRS pilot recordings during cycling",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
   "tier": "light",

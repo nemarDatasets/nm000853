@@ -1,5 +1,5 @@
 {
-  "Name": "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise",
+  "Name": "Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise: seven fNIRS pilot recordings during cycling",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
@@ -39,5 +39,5 @@
   "EthicsApprovals": [
     "The present protocol has been reviewed and accepted by the ethics committee of the University of Lille (ref. D2021-001)."
   ],
-  "Version": "1.0.28"
+  "Version": "1.0.29"
 }

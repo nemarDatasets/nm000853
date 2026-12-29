@@ -1,4 +1,4 @@
-# Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise
+# Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise: seven fNIRS pilot recordings during cycling
 
 This is a derivative fNIRS dataset: seven pilot recordings of oxygenated (HbO) and deoxygenated (HbR) haemoglobin changes during cycle ergometry, converted to BIDS-NIRS (SNIRF) from the haemoglobin text exports in Zenodo record 8108750, Version 4. The recordings come from the pilot tests of a registered report on music, audiobook and no-audio conditions during exercise. They are not the main-study recordings.
 
@@ -33,7 +33,7 @@ The published article states: "The present protocol has been reviewed and accept
 
 ## Recordings
 
-There are 7 recordings: 6 sessions from 2 participants (`sub-S01` and `sub-S02`, 3 sessions each) and 1 recording without a session label (`sub-p001`). Recordings have 78, 81 or 105 channels.
+There are 7 recordings: 6 sessions from 2 participants (`sub-S01` and `sub-S02`, 3 sessions each) and 1 recording without a session label (`sub-p001`). Recordings have 78, 81 or 105 channels in total. Of these, 52, 54 or 70 are haemoglobin channels (HbO and HbR); automated reports such as `derivatives/neuralreport/` count only those.
 
 | Recording | Sampling rate (Hz) | Channels in total | HbO + HbR channels | Total-Hb channels (MISC) | Source-detector pairs | Duration (s) |
 |---|---|---|---|---|---|---|

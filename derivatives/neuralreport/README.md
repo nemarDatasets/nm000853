@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise`.
+Automated signal quality and feasibility summary for `Cerebral Mechanisms Underlying the Effects of Auditory Stimuli During Submaximal Exercise: seven fNIRS pilot recordings during cycling`.
 
 - **QC Status**: PASSED
 - **Modality**: FNIRS
