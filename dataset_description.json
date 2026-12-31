@@ -4,7 +4,7 @@
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
-    "S\u00e9gol\u00e8ne M.R. Gu\u00e9rin",
+    "Ségolène M.R. Guérin",
     "Costas I. Karageorghis",
     "Marine R. Coeugnet",
     "Marcelo Bigliassi",
@@ -35,9 +35,10 @@
       "Version": "4"
     }
   ],
-  "HowToAcknowledge": "Please cite the Zenodo record (Version 4, https://doi.org/10.5281/zenodo.8108750) and the article: Gu\u00e9rin, S. M. R., Karageorghis, C. I., Coeugnet, M. R., Bigliassi, M., & Delevoye-Turrell, Y. N. (2026). Effects of auditory stimuli during exhaustive exercise on cerebral oxygenation and psychophysical responses. Imaging Neuroscience. https://doi.org/10.1162/imag.a.1166",
+  "HowToAcknowledge": "Please cite the Zenodo record (Version 4, https://doi.org/10.5281/zenodo.8108750) and the article: Guérin, S. M. R., Karageorghis, C. I., Coeugnet, M. R., Bigliassi, M., & Delevoye-Turrell, Y. N. (2026). Effects of auditory stimuli during exhaustive exercise on cerebral oxygenation and psychophysical responses. Imaging Neuroscience. https://doi.org/10.1162/imag.a.1166",
   "EthicsApprovals": [
     "The present protocol has been reviewed and accepted by the ethics committee of the University of Lille (ref. D2021-001)."
   ],
-  "Version": "1.0.29"
+  "Version": "1.0.29",
+  "DatasetDOI": "10.82901/nemar.nm000853"
 }
